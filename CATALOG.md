@@ -6,3 +6,7 @@ One row per uploaded Short. Scheduled runs read this to vary formats and learn w
 |---|-----------|--------|-------|----------|--------|-------|
 | 001 | 2026-12-16 | ring-escape (ball escapes 10 spinning rings) | Can the ball escape all 10 rings? 😳 #shorts | nLUJR16kRZE | 25s | generators/ring_escape.py seed 12 |
 | 002 | 2026-12-16 | in-this-town (backfire: everybody stares at phones, Wren 'Low Battery') | In This Town, Everyone Stares at Their Phone… Except Me 📱 #shorts | w2d15Voy2TM (posted manually by owner) | 93s | stories/002-in-this-town-phones.json |
+| 003 | 2026-12-16 | spot-the-odd-one eye test (ugly sweaters, 3 levels) | Find the ODD Ugly Christmas Sweater 👀 Level 3 is EVIL #shorts | WgowKmFfM-Y | 29s | trend: Ugly Sweater Day Dec 18 · 9:00 AM ET · generators/odd_sweater.py |
+| 004 | 2026-12-16 | 5-facts countdown (winter solstice) | 5 Facts About the Longest Night of the Year 🌙 (Dec 21) #shorts | M-gj5cfuxGo | 33s | trend: Winter Solstice Dec 21 · 12:00 PM ET · generators/solstice_facts.py |
+| 005 | 2026-12-16 | symbol-math puzzle, countdown + reveal | Holiday Brain Test: Can You Solve the Last Line in 8 Seconds? 🎄 #shorts | dPN5sKwquMc | 25s | trend: "only geniuses" puzzles (format bet, no data yet) · 4:00 PM ET · generators/holiday_math.py |
+| 006 | 2026-12-16 | Stroop color-word challenge, 3 speeding rounds | Say the COLOR, Not the Word — Your Brain Will Glitch 🤯 #shorts | wRv-m9FpPGU | 30s | wild card · 8:00 PM ET · generators/color_glitch.py |
