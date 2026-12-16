@@ -17,3 +17,16 @@ Channel: 11 subs, 2 videos, no per-video analytics yet (all fields empty), so no
 - Google Year in Search 2026: FIFA World Cup, GTA 6, NeeDoh / squishy toys · idea: "satisfying squishy" animation, World Cup quiz (no logos/players)
 - Fading per Virlo: confetti-pop, headstand-pushup challenge, "my 2026 exit song"
 Sources: socialpilot.co/blog/tiktok-trends, virlo.ai/trends, startups.co.uk/news/social-media-trends-december-2026, buzzfeed biggest-tiktok-trends-2026, blog.google year-in-search-2026
+
+## 2026-12-16 (daily long story run, 1:13 PM ET)
+Channel: per-video analytics still empty in Windsor (last 30 days), so no performance signal yet.
+- Elf "mischief / watching you" gags, December 1 elf arrivals · huge every December, kid-friendly · USED (#007 story: everyone has a tiny elf except me, mystery shape)
+- Winter Solstice / longest night (Mon Dec 21) · seasonal search spike · USED as the story's crisis night
+- "Doomsday interview" meme: being obsessed with a topic nobody else cares about (Virlo, top format Dec 14-16) · fits "everyone X except me" framing · not used (celebrity audio)
+- Eye-trend acting challenge (+353% week on week), "Tell me baby do you recognize me" glow-up · rising · not used (sound/face based)
+- Slow-mo walk to "I'm With You" (fire hall version ~9.5M) · not used (copyrighted audio)
+- Burr basket / brr basket winter gift hamper (~39.5K videos) · cozy winter · idea: "everyone gets a brr basket except me" story
+- Jingle Bell Rock Brazil funk dance, DOD dance, The Jawn "wait for the drop" · dances, not used
+- Hooks: curiosity/mystery hooks doing best this week (Virlo) · applied to title
+- Gen Alpha slang still searched: 6-7, aura/aura farming, clanker, mogging, crash out · idea: "everyone has a robot (clanker) except me"
+Sources: virlo.ai/trending-on-tiktok-this-week, archyde.com (TikTok December 2026 trends), angles.video/tiktok-trends-this-week, mentalfloss.com top-gen-alpha-slang-2026

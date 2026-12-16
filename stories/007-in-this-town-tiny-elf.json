@@ -1,0 +1,571 @@
+{
+ "title": "In This Town, Everyone Has a Tiny Elf Except Me",
+ "shape": "mystery",
+ "rule": "In this town, everybody has a tiny elf, except me.",
+ "town_does": "companion",
+ "hero": {
+  "name": "Marlo",
+  "gender": "girl",
+  "thing": "painting",
+  "nickname": "Empty Shelf"
+ },
+ "cast": [
+  {
+   "name": "Grandma Bea",
+   "role": "grandma"
+  },
+  {
+   "name": "Tavi",
+   "role": "best friend"
+  },
+  {
+   "name": "Quinn",
+   "role": "neighbor"
+  },
+  {
+   "name": "Jory",
+   "role": "brother"
+  }
+ ],
+ "habit": "painting a glowing star on my window every night",
+ "callback": "the dog's elf counting chewed shoes",
+ "pieces": [
+  {
+   "name": "elf",
+   "use": "companion",
+   "size": 2.2,
+   "fly": true,
+   "parts": [
+    {
+     "id": "body",
+     "shape": "box",
+     "size": [
+      1.0,
+      1.1,
+      0.8
+     ],
+     "color": "#2e9e4f",
+     "at": [
+      0,
+      1.0,
+      0
+     ]
+    },
+    {
+     "id": "belt",
+     "shape": "box",
+     "size": [
+      1.05,
+      0.18,
+      0.85
+     ],
+     "color": "#3a2a1a",
+     "at": [
+      0,
+      -0.2,
+      0
+     ],
+     "parent": "body"
+    },
+    {
+     "id": "buckle",
+     "shape": "box",
+     "size": [
+      0.25,
+      0.2,
+      0.05
+     ],
+     "color": "#f2c94c",
+     "at": [
+      0,
+      -0.2,
+      0.44
+     ],
+     "parent": "body"
+    },
+    {
+     "id": "collar",
+     "shape": "cone",
+     "size": [
+      1.3,
+      0.3,
+      1.1
+     ],
+     "color": "#d93a3a",
+     "at": [
+      0,
+      0.6,
+      0
+     ],
+     "turn": [
+      180,
+      0,
+      0
+     ],
+     "parent": "body"
+    },
+    {
+     "id": "head",
+     "shape": "ball",
+     "size": [
+      0.9,
+      0.9,
+      0.9
+     ],
+     "color": "#f5c9a6",
+     "at": [
+      0,
+      1.15,
+      0
+     ],
+     "parent": "body"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.26,
+      0.26,
+      0.26
+     ],
+     "color": "#ffffff",
+     "at": [
+      -0.2,
+      0.08,
+      0.38
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.26,
+      0.26,
+      0.26
+     ],
+     "color": "#ffffff",
+     "at": [
+      0.2,
+      0.08,
+      0.38
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#1b1b1b",
+     "at": [
+      -0.2,
+      0.08,
+      0.5
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.12,
+      0.12,
+      0.12
+     ],
+     "color": "#1b1b1b",
+     "at": [
+      0.2,
+      0.08,
+      0.5
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.14,
+      0.14,
+      0.14
+     ],
+     "color": "#e88a7a",
+     "at": [
+      0,
+      -0.1,
+      0.46
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "cone",
+     "size": [
+      0.25,
+      0.5,
+      0.15
+     ],
+     "color": "#f5c9a6",
+     "at": [
+      -0.5,
+      0.1,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      70
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "cone",
+     "size": [
+      0.25,
+      0.5,
+      0.15
+     ],
+     "color": "#f5c9a6",
+     "at": [
+      0.5,
+      0.1,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      -70
+     ],
+     "parent": "head"
+    },
+    {
+     "id": "hat",
+     "shape": "cone",
+     "size": [
+      0.85,
+      1.2,
+      0.85
+     ],
+     "color": "#d93a3a",
+     "at": [
+      0,
+      0.8,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      -15
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ring",
+     "size": [
+      0.95,
+      0.95,
+      0.35
+     ],
+     "color": "#ffffff",
+     "at": [
+      0,
+      0.3,
+      0
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ],
+     "parent": "head"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.25,
+      0.25,
+      0.25
+     ],
+     "color": "#ffffff",
+     "at": [
+      0,
+      0.65,
+      0
+     ],
+     "parent": "hat",
+     "motion": "bob"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.25,
+      0.8,
+      0.25
+     ],
+     "color": "#2e9e4f",
+     "at": [
+      -0.62,
+      0.05,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      20
+     ],
+     "parent": "body",
+     "motion": "wag"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.25,
+      0.8,
+      0.25
+     ],
+     "color": "#2e9e4f",
+     "at": [
+      0.62,
+      0.05,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      -20
+     ],
+     "parent": "body"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.3,
+      0.6,
+      0.3
+     ],
+     "color": "#d93a3a",
+     "at": [
+      -0.25,
+      -0.75,
+      0
+     ],
+     "parent": "body"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.3,
+      0.6,
+      0.3
+     ],
+     "color": "#2e9e4f",
+     "at": [
+      0.25,
+      -0.75,
+      0
+     ],
+     "parent": "body"
+    },
+    {
+     "shape": "wing",
+     "size": [
+      0.8,
+      0.7,
+      1
+     ],
+     "color": "#bfe6ff",
+     "at": [
+      -0.55,
+      0.3,
+      -0.6
+     ],
+     "turn": [
+      0,
+      0,
+      20
+     ],
+     "parent": "body",
+     "motion": "flap"
+    },
+    {
+     "shape": "wing",
+     "size": [
+      0.8,
+      0.7,
+      1
+     ],
+     "color": "#bfe6ff",
+     "at": [
+      0.55,
+      0.3,
+      -0.6
+     ],
+     "turn": [
+      0,
+      180,
+      20
+     ],
+     "parent": "body",
+     "motion": "flap"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody has a tiny elf, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "On December first, an elf lands on every kid's shelf."
+  },
+  {
+   "beat": "rule",
+   "say": "It watches you all day. Then every night, it flies north and reports."
+  },
+  {
+   "beat": "rule",
+   "say": "Get reported naughty, and you get socks. Only socks."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman's elf reports every letter he drops. Forty-two this week."
+  },
+  {
+   "beat": "example",
+   "say": "The teacher's elf grades her teaching."
+  },
+  {
+   "beat": "example",
+   "say": "C minus."
+  },
+  {
+   "beat": "example",
+   "say": "Even the dog has an elf! It counts every shoe he chews."
+  },
+  {
+   "beat": "example",
+   "say": "Nineteen."
+  },
+  {
+   "beat": "alone",
+   "say": "Every kid in school wakes up to a shelf with an elf on it. Mine is just dust."
+  },
+  {
+   "beat": "alone",
+   "say": "At lunch, the elves all whisper about their kids."
+  },
+  {
+   "beat": "alone",
+   "say": "I eat alone. Nobody's writing about me."
+  },
+  {
+   "beat": "nickname",
+   "say": "My neighbor Quinn calls me Empty Shelf."
+  },
+  {
+   "beat": "nickname",
+   "say": "He put a sock on my shelf with a face drawn on it."
+  },
+  {
+   "beat": "line",
+   "who": "Quinn",
+   "say": "Look, Empty Shelf finally got an elf!"
+  },
+  {
+   "beat": "line",
+   "who": "Grandma Bea",
+   "say": "Keep the star lit, Marlo."
+  },
+  {
+   "beat": "plant",
+   "say": "So every night I paint a glowing star on my window."
+  },
+  {
+   "beat": "plant",
+   "say": "And every morning, there are tiny footprints in the snow on my windowsill."
+  },
+  {
+   "beat": "cast",
+   "say": "My best friend Tavi has the fanciest elf in town. She still sits with me."
+  },
+  {
+   "beat": "line",
+   "who": "Tavi",
+   "say": "Your shelf isn't empty. It's waiting."
+  },
+  {
+   "beat": "cast",
+   "say": "My brother Jory's elf reported him three times. For breathing loud."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came the longest night of the year."
+  },
+  {
+   "beat": "crisis",
+   "say": "All forty-one elves flew north for the big report. And the snow came down."
+  },
+  {
+   "beat": "crisis",
+   "say": "Morning came. Not one elf came back."
+  },
+  {
+   "beat": "crisis",
+   "say": "Kids cried. The mayor cried. Even the dog cried."
+  },
+  {
+   "beat": "line",
+   "who": "Quinn",
+   "say": "No elves means no Christmas!"
+  },
+  {
+   "beat": "crisis",
+   "say": "That night every window in town was dark. Except mine."
+  },
+  {
+   "beat": "line",
+   "who": "Grandma Bea",
+   "say": "Keep the star lit, Marlo."
+  },
+  {
+   "beat": "crisis",
+   "say": "So I painted my star bigger. And bigger. Until three in the morning."
+  },
+  {
+   "beat": "reveal",
+   "say": "Then something tapped on my window."
+  },
+  {
+   "beat": "reveal",
+   "say": "Forty-one tiny elves, covered in snow, waving at me!"
+  },
+  {
+   "beat": "reveal",
+   "say": "They got lost in the snow. They followed my star home."
+  },
+  {
+   "beat": "reveal",
+   "say": "Those footprints on my windowsill? They stop there to rest. Every single night."
+  },
+  {
+   "beat": "line",
+   "who": "Grandma Bea",
+   "say": "Elves don't watch the star. They follow it."
+  },
+  {
+   "beat": "reveal",
+   "say": "That's why I never got an elf. I was the one they needed to find."
+  },
+  {
+   "beat": "flip",
+   "say": "Now every elf in town waves at my window on the way home."
+  },
+  {
+   "beat": "flip",
+   "say": "Quinn's elf reported him for the sock thing. He got twelve pairs of socks."
+  },
+  {
+   "beat": "twist",
+   "say": "So yeah. Everybody in this town has an elf. I have forty-one."
+  }
+ ]
+}
