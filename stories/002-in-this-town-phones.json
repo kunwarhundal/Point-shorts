@@ -1,0 +1,188 @@
+{
+ "title": "Everybody stares at phones except me",
+ "shape": "backfire",
+ "rule": "In this town, everybody stares at their phone all day, except me.",
+ "town_does": "phones",
+ "hero": {
+  "name": "Wren",
+  "gender": "girl",
+  "thing": "running",
+  "nickname": "Low Battery"
+ },
+ "cast": [
+  {
+   "name": "Hana",
+   "role": "best friend"
+  },
+  {
+   "name": "Grandpa Walt",
+   "role": "grandpa"
+  },
+  {
+   "name": "Dex",
+   "role": "neighbor"
+  },
+  {
+   "name": "Ozzy",
+   "role": "brother"
+  }
+ ],
+ "habit": "running the whole town every night and counting every house",
+ "callback": "the mayor asking the lamp post for directions",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody stares at their phone all day, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "You get your first phone the day you're born. Before your name."
+  },
+  {
+   "beat": "rule",
+   "say": "Nobody looks up. Ever. The street lights are just for charging."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman follows his map app to every door."
+  },
+  {
+   "beat": "example",
+   "say": "Not once. In thirty years."
+  },
+  {
+   "beat": "example",
+   "say": "The mayor asks his phone for directions to his own office."
+  },
+  {
+   "beat": "example",
+   "say": "Even the baby has two phones. One for each hand!"
+  },
+  {
+   "beat": "example",
+   "say": "She already blocked me."
+  },
+  {
+   "beat": "cast",
+   "say": "My brother Ozzy has walked into the same lamp post forty times."
+  },
+  {
+   "beat": "cast",
+   "say": "He says it moves."
+  },
+  {
+   "beat": "nickname",
+   "say": "Dex next door calls me Low Battery, because I don't even own a phone."
+  },
+  {
+   "beat": "line",
+   "who": "Dex",
+   "say": "Hey Low Battery, did you charge your face today?"
+  },
+  {
+   "beat": "line",
+   "who": "Dex",
+   "say": "Oh wait. It's still on zero percent."
+  },
+  {
+   "beat": "alone",
+   "say": "So every night, I run. Every street in town, end to end."
+  },
+  {
+   "beat": "habit",
+   "say": "And I count the houses. Three hundred and twelve. I know every single door."
+  },
+  {
+   "beat": "plant",
+   "say": "Grandpa Walt always says the same thing when I get back."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Walt",
+   "say": "Phones know the way. Feet remember it."
+  },
+  {
+   "beat": "plant",
+   "say": "My best friend Hana made me a promise."
+  },
+  {
+   "beat": "line",
+   "who": "Hana",
+   "say": "If my phone ever dies, I'm following you."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came the first snow night. At eight o'clock, every phone in town froze."
+  },
+  {
+   "beat": "crisis",
+   "say": "All of them. At the same second. Black screens everywhere."
+  },
+  {
+   "beat": "crisis",
+   "say": "Nobody knew which house was theirs. The map app was the only one who knew."
+  },
+  {
+   "beat": "crisis",
+   "say": "The mayor stood in the square and asked a lamp post for directions."
+  },
+  {
+   "beat": "crisis",
+   "say": "It didn't answer."
+  },
+  {
+   "beat": "line",
+   "say": "So I climbed on the bench and yelled. Follow me! I know every door!"
+  },
+  {
+   "beat": "line",
+   "who": "Dex",
+   "say": "Follow Low Battery? I'd rather freeze."
+  },
+  {
+   "beat": "line",
+   "say": "He almost did."
+  },
+  {
+   "beat": "turn",
+   "say": "Hana didn't even think. She kept her promise and followed me."
+  },
+  {
+   "beat": "turn",
+   "say": "Four minutes later she was home, in bed, warm."
+  },
+  {
+   "beat": "turn",
+   "say": "Without a single bar."
+  },
+  {
+   "beat": "win",
+   "say": "Then the whole town lined up behind me. Three hundred and twelve houses, one by one!"
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Walt",
+   "say": "Phones know the way. Feet remember it."
+  },
+  {
+   "beat": "reveal",
+   "say": "Their phones knew the way. But my feet remembered it."
+  },
+  {
+   "beat": "flip",
+   "say": "Dex was last. He was so cold he called me Wren. Twice."
+  },
+  {
+   "beat": "flip",
+   "say": "Now every night, the whole town runs with me. Grandpa Walt too, in his slippers!"
+  },
+  {
+   "beat": "twist",
+   "say": "Well, almost everyone. The mayor still asks the lamp post for directions."
+  },
+  {
+   "beat": "twist",
+   "say": "He says it's getting better."
+  }
+ ]
+}
