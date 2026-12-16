@@ -1,10 +1,13 @@
 """Render 'Will it overflow?' from overflow_sim.py output.
-usage: python3 overflow_render.py sim.npz out.mp4
+usage: python3 overflow_render.py sim.npz out.mp4 [sim_module]
+sim_module: overflow_sim (pour + spinning arm, default) or split_sim (every hit splits a ball).
 """
 import sys, math, colorsys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from pointlib import *
-import overflow_sim as S
+import importlib
+S = importlib.import_module(sys.argv[3] if len(sys.argv) > 3 else "overflow_sim")
+SPLIT = S.__name__ == "split_sim"
 
 d = np.load(sys.argv[1], allow_pickle=True)
 POS, IDS = d["pos"], d["ids"]
@@ -49,6 +52,8 @@ def scene(cr, t, f):
     cr.set_source(g); cr.paint()
     # spout
     sx, sy = S.SPOUT
+    if SPLIT:
+        sy = -999
     rrect(cr, sx - 34, sy - 120, 68, 110, 14)
     cr.set_source_rgba(1, 1, 1, 0.12); cr.fill_preserve()
     cr.set_source_rgba(1, 1, 1, 0.6); cr.set_line_width(4); cr.stroke()
@@ -61,12 +66,26 @@ def scene(cr, t, f):
         k = 0.5 + 0.5 * math.sin(t * 14)
         wc = (1, 1 - 0.5 * k, 1 - 0.5 * k)
     cr.set_source_rgba(*wc, 0.95); cr.set_line_width(2 * S.WALL_R + 2)
-    cr.arc(S.CX, S.CY, S.R, a0, a0 + 2 * math.pi - 2 * S.OPEN); cr.stroke()
+    if SPLIT and t < OT:
+        cr.arc(S.CX, S.CY, S.R, 0, 2 * math.pi); cr.stroke()
+    else:
+        cr.arc(S.CX, S.CY, S.R, a0, a0 + 2 * math.pi - 2 * S.OPEN); cr.stroke()
+    if SPLIT and t >= OT:   # rim shards flying off
+        lt = t - OT
+        for k in range(6):
+            ang = -math.pi / 2 + (k - 2.5) * S.OPEN / 3
+            dist = S.R + 420 * lt
+            x = S.CX + dist * math.cos(ang) + (k - 2.5) * 60 * lt
+            y = S.CY + dist * math.sin(ang) + 900 * lt * lt
+            cr.save(); cr.translate(x, y); cr.rotate(lt * (6 + k))
+            cr.set_source_rgba(1, 0.3, 0.3, 0.95); cr.rectangle(-22, -5, 44, 10); cr.fill(); cr.restore()
     # balls
     pos, ids = POS[f], IDS[f]
     for (x, y), i in zip(pos, ids):
         draw_ball(cr, float(x), float(y), int(i))
     # arm
+    if not S.ARM_LEN:
+        return
     th = t * S.ARM_SPD
     for a in (th, th + S.ARM_BEND):
         ex, ey = S.CX + S.ARM_LEN * math.cos(a), S.CY + S.ARM_LEN * math.sin(a)
@@ -87,10 +106,11 @@ def frame(cr, t):
         text(cr, "WILL IT OVERFLOW?", CX, 190, 92 * clamp(p), "#ffffff", outline=10, maxw=860)
         near = n / max(OC, 1)
         col = "#ffd23f" if near < 0.8 else ("#f87171" if int(t * 6) % 2 else "#ffffff")
-        text(cr, f"{n} BALLS", CX, 300, 76, col, outline=8)
+        text(cr, f"{n} BALL" + ("" if n == 1 else "S"), CX, 300, 76, col, outline=8)
         if t < 4.0:
             a = clamp(t / 0.3) * clamp((4.0 - t) / 0.3)
-            text(cr, "Guess how many it takes", CX, 1450, 54, "#ffffff", outline=7, alpha=a)
+            text(cr, "Every hit splits a ball" if SPLIT else "Guess how many it takes", CX, 1450, 54,
+                 "#ffffff", outline=7, alpha=a)
         elif near > 0.8:
             text(cr, "ALMOST...", CX, 1450, 70, "#f87171", outline=8)
         else:
