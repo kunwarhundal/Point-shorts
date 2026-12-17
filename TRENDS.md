@@ -30,3 +30,17 @@ Channel: per-video analytics still empty in Windsor (last 30 days), so no perfor
 - Hooks: curiosity/mystery hooks doing best this week (Virlo) · applied to title
 - Gen Alpha slang still searched: 6-7, aura/aura farming, clanker, mogging, crash out · idea: "everyone has a robot (clanker) except me"
 Sources: virlo.ai/trending-on-tiktok-this-week, archyde.com (TikTok December 2026 trends), angles.video/tiktok-trends-this-week, mentalfloss.com top-gen-alpha-slang-2026
+
+## 2026-12-17 (daily Shorts run, ~8 AM ET)
+Channel: Windsor per-video analytics still return no rows (30 and 90 days), so no performance signal yet; only comment is "First" on #002 (already answered).
+- "Theater going insane" CapCut template (cheering theater audience reacting to an image) · fresh on Virlo, big crowd payoff = rewatch · USED as original animation (#012 crowd + block-built tree + star drop)
+- Crossword Puzzle Day (Mon Dec 21) + Christmas word games · seasonal puzzle searches, comment-your-score bait · USED (#009 word scramble)
+- Christmas gift week, Christmas Eve / National Re-gifting Day (Dec 24) · "pick a gift" choice content gets combos in comments · USED (#010 pick-a-gift)
+- Odd-one-out eye tests · our clearest comment-driver format so far · USED again (#011 snowmen)
+- Dec 18: National Twin Day, Ugly Christmas Sweater Day, Answer the Phone Like Buddy the Elf Day · idea: "find the twins" eye test tomorrow
+- Dec 19 Hard Candy Day, Dec 20 Go Caroling Day, Dec 21 Humbug Day + solstice, Dec 23 Festivus + Christmas Movie Marathon Day · seasonal hooks for coming days
+- Memes (SocialBee Dec): "huss huss huss" Roblox chant edits, "I got so mad" (over-the-top anger at trivial things), "tries to act nonchalant" · idea: "I got so mad" animated POV about tiny holiday annoyances (original audio)
+- Driver take me to… (animated vehicle gag), eye-trend acting challenge, unicorn toothpaste glow · original-animation candidates, not used (audio-defined)
+- Elf on the Shelf proof · falling fast (-75% week on week per Virlo) · skip
+- Fading: wearing vs styling outfit transitions
+Sources: virlo.ai/trends, socialbee.com/blog/trending-tiktok-memes, nationaldaycalendar.com/december/days, blog.mean.ceo/youtube-shorts-trends-december-2026
