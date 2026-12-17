@@ -44,3 +44,15 @@ Channel: Windsor per-video analytics still return no rows (30 and 90 days), so n
 - Elf on the Shelf proof · falling fast (-75% week on week per Virlo) · skip
 - Fading: wearing vs styling outfit transitions
 Sources: virlo.ai/trends, socialbee.com/blog/trending-tiktok-memes, nationaldaycalendar.com/december/days, blog.mean.ceo/youtube-shorts-trends-december-2026
+
+## 2026-12-17 (daily long story run, 1:13 PM ET)
+Channel: Windsor per-video analytics (last 30 days) still return no rows, so no performance signal yet.
+- "Jingle Bell Brazil Dance" · #2 on MakeTrend Dec 16 at ~49.9K new videos/day (+2%, peak), the strongest holiday trend · USED (#013 story: everybody does the jingle dance all December except me, grind shape, the speaker freezes at the Christmas Eve contest and the hero's counted beat saves the town)
+- "In This Town" variants: "Everybody Goes Out Partying Except Me" fading (3.9K/day, -30%), "Everyone Gets a Sweater on December 3rd" (42.8M views, top 5.9M) archived since Dec 11, "Everyone Plays GTA 6 Except Me" listed · the format still pulls; ride a fresh holiday rule rather than a tired one
+- "Boom Clap Confetti" #1 on MakeTrend (87.6K/day) but -26%, past peak · not used (sound-based)
+- "Wearing vs Styling Outfit" rising on MakeTrend (+23%) but fading on Virlo · not used
+- "Genie 4 Wishes" rising +43% from a small base · idea: "everyone gets 3 wishes except me" story
+- "Report to the North Pole for Work", "Grinch Pet", "Christmas Cat Snow", "Christmas Elf Dance" · holiday ideas, not used yet; idea: "everyone gets a North Pole job letter except me"
+- "POV: You're the Villain But…", "Friend group POV: the glue of the friend group" · POV skits, not used
+- Shorts feed drives ~61% of organic Shorts views (Metricool via Mean CEO) · keep the hook in the first second
+Sources: maketrendai.com/tiktok-trends/2026-12-16, virlo.ai/trends/2026-12, virlo.ai/trends/in-this-town-everyone-gets-a-sweater-on, anijam.ai/blog/youtube-shorts-trends, blog.mean.ceo/youtube-shorts-trends-december-2026

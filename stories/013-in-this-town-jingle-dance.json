@@ -1,0 +1,202 @@
+{
+ "title": "In This Town, Everyone Does the Jingle Dance Except Me",
+ "shape": "grind",
+ "rule": "In this town, everybody does the jingle dance all December, except me.",
+ "town_does": "party",
+ "hero": {
+  "name": "Tavi",
+  "gender": "girl",
+  "thing": "jump rope",
+  "nickname": "Frozen Feet"
+ },
+ "cast": [
+  {
+   "name": "Pim",
+   "role": "best friend"
+  },
+  {
+   "name": "Rue",
+   "role": "sister"
+  },
+  {
+   "name": "Grandpa Hal",
+   "role": "grandpa"
+  },
+  {
+   "name": "Zora",
+   "role": "neighbor"
+  }
+ ],
+ "event": "the Jingle Jam",
+ "habit": "counting every jump out loud, because my old speaker only plays static",
+ "callback": "the goldfish dancing",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody does the jingle dance all December, except me."
+  },
+  {
+   "beat": "catch",
+   "say": "Five, six, seven, eight. Jump."
+  },
+  {
+   "beat": "rule",
+   "say": "On December first, the giant speaker in the town square turns on."
+  },
+  {
+   "beat": "rule",
+   "say": "It plays one song for twenty four days. Stop dancing, and people check if you're okay."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman dances every package to the door."
+  },
+  {
+   "beat": "example",
+   "say": "Most of them arrive dizzy."
+  },
+  {
+   "beat": "example",
+   "say": "The teacher grades our tests with her hips."
+  },
+  {
+   "beat": "example",
+   "say": "I got a B minus. Wiggle minus."
+  },
+  {
+   "beat": "example",
+   "say": "Even the goldfish dances, fins on the beat!"
+  },
+  {
+   "beat": "cast",
+   "say": "Pim, my best friend, has learned forty seven dance moves."
+  },
+  {
+   "beat": "cast",
+   "say": "He does them in his sleep."
+  },
+  {
+   "beat": "cast",
+   "say": "My sister Rue danced so hard she wore out three pairs of boots."
+  },
+  {
+   "beat": "cast",
+   "say": "She's on pair four."
+  },
+  {
+   "beat": "cast",
+   "say": "Zora from next door is the best dancer in town, and she knows it."
+  },
+  {
+   "beat": "cast",
+   "say": "She tells everyone. Daily."
+  },
+  {
+   "beat": "nickname",
+   "say": "She calls me Frozen Feet, because I stand still when the song plays."
+  },
+  {
+   "beat": "line",
+   "who": "Zora",
+   "say": "Hey Frozen Feet, did your battery die?"
+  },
+  {
+   "beat": "alone",
+   "say": "So every night, I jump rope alone in my driveway."
+  },
+  {
+   "beat": "habit",
+   "say": "My old speaker only plays static, so I count every jump out loud."
+  },
+  {
+   "beat": "catch",
+   "say": "Five, six, seven, eight. Jump."
+  },
+  {
+   "beat": "montage",
+   "say": "Snow. Wind. Ice on the rope. Five hundred jumps a night."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Hal",
+   "say": "Kiddo, the rope is not a dance partner."
+  },
+  {
+   "beat": "line",
+   "say": "He tried it anyway. Twice."
+  },
+  {
+   "beat": "event",
+   "say": "Then came the Jingle Jam on Christmas Eve. Us against Frostwick."
+  },
+  {
+   "beat": "laugh",
+   "say": "I walked on stage with my rope, and the whole crowd laughed. Frozen Feet!"
+  },
+  {
+   "beat": "crisis",
+   "say": "Then the snow got into the giant speaker. The song stopped."
+  },
+  {
+   "beat": "crisis",
+   "say": "Not one more jingle."
+  },
+  {
+   "beat": "crisis",
+   "say": "Our whole town froze mid wiggle. Without the song, nobody knew the beat."
+  },
+  {
+   "beat": "crisis",
+   "say": "Frostwick was winning by nine points."
+  },
+  {
+   "beat": "turn",
+   "say": "That's when I realized. They never counted. The song counted for them."
+  },
+  {
+   "beat": "turn",
+   "say": "But I had been counting out loud every single night."
+  },
+  {
+   "beat": "catch",
+   "say": "Five, six, seven, eight. Jump!"
+  },
+  {
+   "beat": "win",
+   "say": "The whole town danced to my count. We won by twelve points!"
+  },
+  {
+   "beat": "silence",
+   "say": "Frostwick went silent."
+  },
+  {
+   "beat": "line",
+   "who": "Zora",
+   "say": "How do you keep the beat without music?"
+  },
+  {
+   "beat": "answer",
+   "say": "While you were dancing to a speaker, I was dancing to static."
+  },
+  {
+   "beat": "flip",
+   "say": "Now the whole town jumps rope in the square, counting out loud."
+  },
+  {
+   "beat": "flip",
+   "say": "Pim counts in his sleep. Grandpa Hal jumps in his slippers."
+  },
+  {
+   "beat": "flip",
+   "say": "Zora calls me Coach now."
+  },
+  {
+   "beat": "twist",
+   "say": "And the goldfish? It quit the jingle dance."
+  },
+  {
+   "beat": "twist",
+   "say": "Now it only dances to static."
+  }
+ ]
+}
