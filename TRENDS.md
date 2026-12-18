@@ -56,3 +56,17 @@ Channel: Windsor per-video analytics (last 30 days) still return no rows, so no 
 - "POV: You're the Villain But…", "Friend group POV: the glue of the friend group" · POV skits, not used
 - Shorts feed drives ~61% of organic Shorts views (Metricool via Mean CEO) · keep the hook in the first second
 Sources: maketrendai.com/tiktok-trends/2026-12-16, virlo.ai/trends/2026-12, virlo.ai/trends/in-this-town-everyone-gets-a-sweater-on, anijam.ai/blog/youtube-shorts-trends, blog.mean.ceo/youtube-shorts-trends-december-2026
+
+## 2026-12-18 (daily Shorts run, ~8 AM ET)
+Channel: Windsor per-video analytics (last 30 days) still return no rows. Comments are the only signal: #005 symbol-math brain test has 7 of the 10 comments this week (answers "22", "42", "120", worked solutions), so puzzles with a single checkable answer are our best comment driver. Replied to 5.
+- National Twin Day (Fri Dec 18) · today's date hook, fits our eye-test format · USED (#014 find the twins)
+- Eye trend acting challenge (Virlo: 210 creators this week, +20900%, examples 3.5M/3.2M views) · "say it with only your eyes" is easy to play along with · USED as original A/B/C quiz with a cartoon monster (#015)
+- Glow-up transformations ("Tell me baby do you recognize me" glow up 375 creators; "Losing our baby faces" +72%) · before/after payoff · USED as a snowflake glow-up animation (#017, wild card)
+- #winter fastest-growing hashtag on Trendrole (+238%) · USED in #017
+- Doomsday movie interview meme (562 creators, fresh) · "obsessed with a niche topic" · not used (celebrity audio); idea: POV text story about being obsessed with snowflake facts
+- Theater going insane (126 creators) · already used yesterday (#012)
+- Unicorn toothpaste glow, Driver take me to Chanel · audio/lip-sync based · not used
+- POV videos (+20%) and couple POV (+34%) on Trendrole · idea: animated object POV ("POV: you're the last cookie on the plate")
+- Fading/peaking: wearing vs styling outfit (-66%), Panem today (-14%), I'm With You slow-mo (peaking)
+- Coming days: Dec 19 Hard Candy Day / Look for an Evergreen Day, Dec 20 Go Caroling Day, Dec 21 solstice + Crossword Puzzle Day + Humbug Day, Dec 23 Festivus + Christmas Movie Marathon Day, Dec 24 Christmas Eve + Re-gifting Day
+Sources: virlo.ai/trends, trendrole.com/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026, checkiday.com/12/19, nationaldaycalendar.com/december/days?week=4
