@@ -70,3 +70,12 @@ Channel: Windsor per-video analytics (last 30 days) still return no rows. Commen
 - Fading/peaking: wearing vs styling outfit (-66%), Panem today (-14%), I'm With You slow-mo (peaking)
 - Coming days: Dec 19 Hard Candy Day / Look for an Evergreen Day, Dec 20 Go Caroling Day, Dec 21 solstice + Crossword Puzzle Day + Humbug Day, Dec 23 Festivus + Christmas Movie Marathon Day, Dec 24 Christmas Eve + Re-gifting Day
 Sources: virlo.ai/trends, trendrole.com/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026, checkiday.com/12/19, nationaldaycalendar.com/december/days?week=4
+
+## 2026-12-18 (daily long story run, 1:13 PM ET)
+Channel: 18 subscribers. Windsor per-video analytics (last 30 days) still return no rows. Comments: #005 brain test keeps pulling answers; #013 jingle-dance story got "Huss huss huss but dancing".
+- Winter break starts this week for most US schools + "sleeping in on break" is universally relatable · #winter fastest-growing hashtag on TrendRole (+238%), #relatablememes +4.6M views · USED (#018 story: everybody sleeps till noon on winter break except me, backfire shape, dawn/daytime snow look instead of the night town)
+- "In This Town" variants: partying variant fading, sweater variant had a Dec 3 spike, GTA 6 variant listed · format still alive; varied our title pattern away from "In This Town, Everyone X… Except Me"
+- Doomsday movie interview meme (562 creators, fresh), glow-up "do you recognize me" (375), "Losing our baby faces" (+72%), eye-trend acting (210x) · strongest new formats, all audio-based · not used
+- POV videos +20%, couple POV +34% (TrendRole); "POV: while everyone else is…" hook doing well (Volume) · idea: POV story next time
+- Peaking/fading: Panem today (-14%), I'm With You slow-mo, wearing vs styling (-66%), shoulder-carry selfie, piggyback flip
+Sources: virlo.ai/trends, virlo.ai/trends/2026-12, trendrole.com/tiktok-trends, tryvolume.app/working

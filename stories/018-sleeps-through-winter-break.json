@@ -1,0 +1,219 @@
+{
+ "title": "My Whole Town Sleeps Through Winter Break, Except Me",
+ "shape": "backfire",
+ "rule": "In this town, everybody sleeps till noon on winter break, except me.",
+ "town_does": "sleep",
+ "hero": {
+  "name": "Zuri",
+  "gender": "girl",
+  "thing": "singing",
+  "nickname": "Rooster"
+ },
+ "cast": [
+  {
+   "name": "Lulu",
+   "role": "sister"
+  },
+  {
+   "name": "Grandpa Fitz",
+   "role": "grandpa"
+  },
+  {
+   "name": "Hollis",
+   "role": "neighbor"
+  }
+ ],
+ "habit": "singing on the porch at six every morning",
+ "callback": "the mayor gives speeches in his sleep",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody sleeps till noon on winter break, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "The second school lets out, the whole town puts on pajamas. For sixteen days."
+  },
+  {
+   "beat": "rule",
+   "say": "And there's one rule. Never, ever wake a sleeper."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman naps on every porch he visits."
+  },
+  {
+   "beat": "example",
+   "say": "Your mail comes in January."
+  },
+  {
+   "beat": "example",
+   "say": "The teacher sleeps standing up in the empty classroom."
+  },
+  {
+   "beat": "example",
+   "say": "Still gives homework."
+  },
+  {
+   "beat": "example",
+   "say": "The mayor gives his holiday speech in his sleep."
+  },
+  {
+   "beat": "example",
+   "say": "Nobody noticed. Best speech yet."
+  },
+  {
+   "beat": "example",
+   "say": "Even the goldfish wears a tiny nightcap!"
+  },
+  {
+   "beat": "alone",
+   "say": "Me? I'm wide awake at six. Every single morning."
+  },
+  {
+   "beat": "alone",
+   "say": "Breakfast alone. Snowman alone. Snowball fight alone."
+  },
+  {
+   "beat": "alone",
+   "say": "I lost."
+  },
+  {
+   "beat": "habit",
+   "say": "So I sing. On my porch, at six, as loud as I can."
+  },
+  {
+   "beat": "nickname",
+   "say": "That's why Hollis next door calls me Rooster."
+  },
+  {
+   "beat": "line",
+   "who": "Hollis",
+   "say": "Hey Rooster, go lay an egg somewhere else!"
+  },
+  {
+   "beat": "line",
+   "say": "Then he filled my boots with snow."
+  },
+  {
+   "beat": "line",
+   "say": "While I was wearing them."
+  },
+  {
+   "beat": "plant",
+   "say": "My sister Lulu sleeps right through my singing. But she made me a promise."
+  },
+  {
+   "beat": "line",
+   "who": "Lulu",
+   "say": "If I ever sleep through something big, sing me awake."
+  },
+  {
+   "beat": "plant",
+   "say": "Grandpa Fitz sleeps too. But he always opens one eye and says this."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Fitz",
+   "say": "Sleepers dream it. Early birds get it."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came Christmas morning. And nobody woke up."
+  },
+  {
+   "beat": "crisis",
+   "say": "Not at noon. Not at six. Not at ten at night."
+  },
+  {
+   "beat": "crisis",
+   "say": "Presents sat under every tree, wrapped and waiting."
+  },
+  {
+   "beat": "crisis",
+   "say": "Not one opened."
+  },
+  {
+   "beat": "crisis",
+   "say": "The snow piled up to the windows, and the whole town kept snoring."
+  },
+  {
+   "beat": "crisis",
+   "say": "Christmas was about to end with nobody in it."
+  },
+  {
+   "beat": "line",
+   "say": "So I stood in the town square and sang my loudest song."
+  },
+  {
+   "beat": "line",
+   "who": "Hollis",
+   "say": "Five more minutes, Rooster."
+  },
+  {
+   "beat": "line",
+   "say": "He said that four hours ago."
+  },
+  {
+   "beat": "turn",
+   "say": "So I went to Lulu's window first, and I sang."
+  },
+  {
+   "beat": "turn",
+   "say": "Her eyes popped open. She kept her promise!"
+  },
+  {
+   "beat": "turn",
+   "say": "Then she sang with me. Two roosters."
+  },
+  {
+   "beat": "win",
+   "say": "We sang down every street. Two hundred and twelve houses, one by one!"
+  },
+  {
+   "beat": "win",
+   "say": "The whole town woke up at eleven, with one hour of Christmas left!"
+  },
+  {
+   "beat": "reveal",
+   "say": "That's when Grandpa Fitz told me his secret."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Fitz",
+   "say": "I was this town's rooster too. Sixty years ago."
+  },
+  {
+   "beat": "reveal",
+   "say": "Sleepers dream it. Early birds get it."
+  },
+  {
+   "beat": "reveal",
+   "say": "And tonight, everybody got it!"
+  },
+  {
+   "beat": "flip",
+   "say": "Hollis woke up last. In a snowdrift. Wearing my boots."
+  },
+  {
+   "beat": "flip",
+   "say": "Now the whole town has one alarm clock for winter break."
+  },
+  {
+   "beat": "flip",
+   "say": "It's me."
+  },
+  {
+   "beat": "twist",
+   "say": "Well, almost everybody. The mayor slept through the whole thing."
+  },
+  {
+   "beat": "twist",
+   "say": "He opened his presents on the twenty sixth, and gave a speech about it. In his sleep."
+  },
+  {
+   "beat": "outro",
+   "say": "Follow for a new story every day. Or I sing at your window."
+  }
+ ]
+}
