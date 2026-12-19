@@ -79,3 +79,15 @@ Channel: 18 subscribers. Windsor per-video analytics (last 30 days) still return
 - POV videos +20%, couple POV +34% (TrendRole); "POV: while everyone else is…" hook doing well (Volume) · idea: POV story next time
 - Peaking/fading: Panem today (-14%), I'm With You slow-mo, wearing vs styling (-66%), shoulder-carry selfie, piggyback flip
 Sources: virlo.ai/trends, virlo.ai/trends/2026-12, trendrole.com/tiktok-trends, tryvolume.app/working
+
+## 2026-12-19 (daily Shorts run, ~7 AM ET)
+Channel: 21 subscribers; analytics through Dec 16 only (2,906 views / 1,517 engaged). Best performer #001 ring escape (1,315 views, 69.6% avg viewed, 1 sub) → Level 2 today (#021). Brain tests still lead comments (28/36/44 answers on #016).
+- National Hard Candy Day + Super/Panic Saturday + Look for an Evergreen Day (Sat Dec 19) · date hook · USED (#019 candy memory test)
+- "Huss Huss Huss" locked-in chant meme (New Engen Dec roundup; viewer comment on #013) · USED as the "Lock-In Test" series name (#019), no audio
+- Copy the Monkey Challenge (New Engen: plush or elf is tossed, everyone copies its landing pose) · USED (#022 original plush monkey, 5 poses)
+- Virlo this week: Doomsday interview meme (634 creators, fresh), Losing our baby faces (364, +80%), Do you recognize me glow up (330), eye trend acting (210), unicorn toothpaste glow (140, +2700%), My Moon My Man couple montage (116, +107%), Jamaican barber hand-over-face (35, +1650%) · mostly audio/face based · not used
+- TrendRole: #winter fastest hashtag again (+155%), movie & series edits +40%, POV +19%, comedy skits rising · idea: winter POV animation
+- New Engen also: Kung Fu Fighting bottle stack (tag-team balancing) · idea: physics "stack the presents" tower; "A random day in…" year recap (CapCut) · idea: "2026 in 12 seconds" year-recap animation late Dec
+- Fading: Panem today (-70%), Boom Clap confetti (-69%), wearing vs styling (-45%)
+- Coming: Dec 20 Go Caroling Day, Dec 21 solstice + Crossword Puzzle Day + Humbug Day + Flashlight Day, Dec 23 Festivus + Christmas Movie Marathon Day, Dec 24 Christmas Eve
+Sources: virlo.ai/trends, trendrole.com/tiktok-trends, newengen.com/insights/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026, checkiday.com/12/19, nationaldaycalendar.com/december/days?week=4
