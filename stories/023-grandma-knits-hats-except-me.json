@@ -1,0 +1,476 @@
+{
+ "title": "Grandma Knits a Hat for the Whole Town… Except Me",
+ "shape": "mystery",
+ "rule": "In this town, everybody wears a hat my grandma knitted, except me.",
+ "town_does": "costume",
+ "hero": {
+  "name": "Pia",
+  "gender": "girl",
+  "thing": "painting",
+  "nickname": "Goosebumps"
+ },
+ "cast": [
+  {
+   "name": "Grandma Odette",
+   "role": "grandma"
+  },
+  {
+   "name": "Wren",
+   "role": "sister"
+  },
+  {
+   "name": "Kip",
+   "role": "neighbor"
+  },
+  {
+   "name": "Mr. Pell",
+   "role": "teacher"
+  }
+ ],
+ "habit": "sweeping up Grandma's leftover yarn into a box under my bed",
+ "callback": "the goldfish in its tiny hat",
+ "pieces": [
+  {
+   "name": "hat",
+   "use": "costume",
+   "size": 2.72,
+   "parts": [
+    {
+     "id": "anchor",
+     "shape": "ball",
+     "size": [
+      0.01,
+      0.01,
+      0.01
+     ],
+     "color": "#d6303a",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "cuff",
+     "shape": "cylinder",
+     "size": [
+      1.312,
+      0.375,
+      1.312
+     ],
+     "color": "#f4efe6",
+     "at": [
+      0.0,
+      1.581,
+      0.0
+     ]
+    },
+    {
+     "id": "dome",
+     "shape": "ball",
+     "size": [
+      1.237,
+      1.05,
+      1.237
+     ],
+     "color": "#d6303a",
+     "at": [
+      0.0,
+      0.3,
+      0.0
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "ring",
+     "size": [
+      1.2,
+      0.112,
+      1.2
+     ],
+     "color": "#2e8b57",
+     "at": [
+      0.0,
+      0.112,
+      0.0
+     ],
+     "parent": "dome"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.165,
+      0.165,
+      0.06
+     ],
+     "color": "#2e8b57",
+     "at": [
+      -0.338,
+      0.0,
+      0.66
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.165,
+      0.165,
+      0.06
+     ],
+     "color": "#2e8b57",
+     "at": [
+      0.0,
+      0.0,
+      0.66
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.165,
+      0.165,
+      0.06
+     ],
+     "color": "#2e8b57",
+     "at": [
+      0.338,
+      0.0,
+      0.66
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.488,
+      0.488,
+      0.488
+     ],
+     "color": "#f4efe6",
+     "at": [
+      0.0,
+      0.6,
+      0.0
+     ],
+     "parent": "dome",
+     "motion": "bob"
+    }
+   ]
+  },
+  {
+   "name": "giant hat",
+   "use": "big",
+   "size": 9,
+   "parts": [
+    {
+     "id": "cuff",
+     "shape": "cylinder",
+     "size": [
+      10,
+      2.2,
+      10
+     ],
+     "color": "#f4efe6",
+     "at": [
+      0,
+      1.1,
+      0
+     ]
+    },
+    {
+     "id": "dome",
+     "shape": "ball",
+     "size": [
+      9.6,
+      8,
+      9.6
+     ],
+     "color": "#7a3fb0",
+     "at": [
+      0,
+      1.4,
+      0
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "ring",
+     "size": [
+      9.4,
+      0.6,
+      9.4
+     ],
+     "color": "#f2b632",
+     "at": [
+      0,
+      0.8,
+      0
+     ],
+     "parent": "dome"
+    },
+    {
+     "shape": "ring",
+     "size": [
+      8.2,
+      0.6,
+      8.2
+     ],
+     "color": "#2e8b57",
+     "at": [
+      0,
+      2.2,
+      0
+     ],
+     "parent": "dome"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.9,
+      0.9,
+      0.3
+     ],
+     "color": "#d6303a",
+     "at": [
+      -2.5,
+      0,
+      4.9
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.9,
+      0.9,
+      0.3
+     ],
+     "color": "#f2b632",
+     "at": [
+      0,
+      0,
+      5.0
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.9,
+      0.9,
+      0.3
+     ],
+     "color": "#d6303a",
+     "at": [
+      2.5,
+      0,
+      4.9
+     ],
+     "turn": [
+      0,
+      0,
+      45
+     ],
+     "parent": "cuff"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      3,
+      3,
+      3
+     ],
+     "color": "#f4efe6",
+     "at": [
+      0,
+      4.4,
+      0
+     ],
+     "parent": "dome",
+     "motion": "bob"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody wears a hat my grandma knitted, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "Every December first, Grandma Odette knits a hat for every person in town. All 312 of them."
+  },
+  {
+   "beat": "rule",
+   "say": "Reindeer hats. Snowman hats. A pom-pom bigger than your head."
+  },
+  {
+   "beat": "rule",
+   "say": "And one rule. You wear your hat every day until New Year's. Even in the bath."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman wears three hats at once. He says it's for luck."
+  },
+  {
+   "beat": "example",
+   "say": "He lost a bet."
+  },
+  {
+   "beat": "example",
+   "say": "The mayor's hat has his own face knitted on it."
+  },
+  {
+   "beat": "example",
+   "say": "Honestly? Better face."
+  },
+  {
+   "beat": "example",
+   "say": "The police dog's hat has two little holes for his ears."
+  },
+  {
+   "beat": "example",
+   "say": "Even the goldfish wears a tiny hat!"
+  },
+  {
+   "beat": "alone",
+   "say": "And me? Her own granddaughter? Nothing. Not even a sock."
+  },
+  {
+   "beat": "alone",
+   "say": "I walk to school in the snow with my ears out. Every single morning."
+  },
+  {
+   "beat": "alone",
+   "say": "They're blue now."
+  },
+  {
+   "beat": "plant",
+   "say": "Every night I sweep up Grandma's leftover yarn and save it in a box under my bed."
+  },
+  {
+   "beat": "plant",
+   "say": "And every night, Grandma says the same thing."
+  },
+  {
+   "beat": "plant",
+   "who": "Grandma Odette",
+   "say": "The best hat takes the longest."
+  },
+  {
+   "beat": "plant",
+   "say": "Her basement door stays locked. All year long."
+  },
+  {
+   "beat": "nickname",
+   "say": "So the kids call me Goosebumps."
+  },
+  {
+   "beat": "nickname",
+   "say": "Kip next door stuffed a snowball down my shirt. On picture day."
+  },
+  {
+   "beat": "line",
+   "who": "Kip",
+   "say": "Nice hat, Goosebumps. Oh wait."
+  },
+  {
+   "beat": "line",
+   "who": "Mr. Pell",
+   "say": "Pia, cover those ears. They're distracting the class."
+  },
+  {
+   "beat": "cast",
+   "say": "My sister Wren got a hat with forty bells on it. She still walks me to school."
+  },
+  {
+   "beat": "cast",
+   "say": "Very loudly."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came the longest night of the year."
+  },
+  {
+   "beat": "crisis",
+   "say": "At six o'clock, the biggest snowstorm in a hundred years hit the town."
+  },
+  {
+   "beat": "crisis",
+   "say": "And all 312 hats started to unravel. At the same time."
+  },
+  {
+   "beat": "crisis",
+   "say": "The whole town stood in the square, ears out, freezing."
+  },
+  {
+   "beat": "crisis",
+   "say": "Kip cried first."
+  },
+  {
+   "beat": "reveal",
+   "say": "That's when Grandma Odette unlocked the basement."
+  },
+  {
+   "beat": "reveal",
+   "say": "It was a giant hat. The biggest in the world. Knitted from ten years of my leftover yarn."
+  },
+  {
+   "beat": "reveal",
+   "who": "Grandma Odette",
+   "say": "The best hat takes the longest."
+  },
+  {
+   "beat": "reveal",
+   "say": "This one's yours, Pia."
+  },
+  {
+   "beat": "flip",
+   "say": "All 312 people fit under my giant hat. Everybody had to ask me first."
+  },
+  {
+   "beat": "flip",
+   "say": "Kip got the spot right under the pom-pom. It drips."
+  },
+  {
+   "beat": "twist",
+   "say": "So yeah. Everybody got a hat from my grandma."
+  },
+  {
+   "beat": "twist",
+   "say": "I got the one the whole town lives in. Even the goldfish."
+  },
+  {
+   "beat": "outro",
+   "say": "Follow for a new story every day. Or Grandma knits you one."
+  }
+ ]
+}

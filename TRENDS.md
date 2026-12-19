@@ -91,3 +91,14 @@ Channel: 21 subscribers; analytics through Dec 16 only (2,906 views / 1,517 enga
 - Fading: Panem today (-70%), Boom Clap confetti (-69%), wearing vs styling (-45%)
 - Coming: Dec 20 Go Caroling Day, Dec 21 solstice + Crossword Puzzle Day + Humbug Day + Flashlight Day, Dec 23 Festivus + Christmas Movie Marathon Day, Dec 24 Christmas Eve
 Sources: virlo.ai/trends, trendrole.com/tiktok-trends, newengen.com/insights/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026, checkiday.com/12/19, nationaldaycalendar.com/december/days?week=4
+
+## 2026-12-19 (daily long story run, 1:13 PM ET)
+Channel: 23 subscribers. Per-video 30-day data: #002 phones story 1,267 views / 784 engaged (best engaged), #001 ring escape 1,315 / 69.6% avg viewed; #007 tiny-elf story barely served (random premise) → keep stories relatable.
+- "In this town everyone gets a sweater on December 3rd" had the biggest single-day "In This Town" peak (241 creators Dec 3, Virlo); partying variant fading (-30%), monster-dances-first variant spiked 3.7x then cooled · ugly holiday knitwear from grandma is universally relatable · USED (#023 story: grandma knits a hat for all 312 people in town except me, mystery shape, longest-night snowstorm)
+- "In my hood, everybody ___, except me" animated story (Tati Blockyanna, big Dec 11-13, SocialPilot) · same template, new wording · noted for title variety
+- Winter Solstice Dec 21 = longest night (SocialPilot cultural moments) · USED as the crisis night in #023
+- Virlo this week: Doomsday interview meme (634 creators), Losing our baby faces (364, +80%), Do you recognize me glow up (330), eye trend acting (210), unicorn toothpaste glow (140, 28x), Theater going insane (126), My moon my man (116, +107% Virlo / past peak MakeTrend) · audio/face based · not used
+- SocialPilot: Boss vs New Guy skit (1.3M ep), Vlogmas day-by-day (#vlogmas 2.88M), lobster-salad parodies (news) · idea: "Day X of winter break" numbered mini-series
+- MakeTrend Dec 16 sounds: Jingle Bell Brazil dance 49.9K/day (peak), Boom Clap confetti past peak, Snowman Dance -49%
+- Fading: Panem today (-70%), Boom Clap confetti (-69%), wearing vs styling (-45%)
+Sources: virlo.ai/trends, virlo.ai/trends/2026-12, virlo.ai/trends/in-this-town-the-monster-dances-first, maketrendai.com/tiktok-trends/2026-12-16, socialpilot.co/blog/tiktok-trends
