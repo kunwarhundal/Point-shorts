@@ -4,3 +4,4 @@ date ET | title | file link | Instagram media id
 ---|---|---|---
 2026-12-18 | My Whole Town Sleeps Through Winter Break… Then Christmas Morning Came 😴❄️ | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-18/story-sleeps-through-winter-break.mp4 | 18137441302818040
 2026-12-19 | Grandma Knit a Hat for All 312 People in Town… Except Me 🧶 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-19/story-grandma-knits-hats.mp4 | 18119979113039323
+2026-12-20 | Jingle Bells, But Every Bounce Plays a Note 🔔 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/5-jingle-bells-music-ball.mp4 | 18111478283202248

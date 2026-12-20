@@ -32,3 +32,15 @@
 - Tags: boss vs new guy, new guy, christmas skit, elf, north pole, funny animation, christmas comedy, workshop, cartoon
 - File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/4-boss-vs-new-guy.mp4 · generators/boss_new_guy.py
 - Instagram caption: Boss vs New Guy: North Pole edition 🎁 Day 1. Which job should he mess up next? #bossvsnewguy #christmas #animation #funny #reels
+
+## 5. Jingle Bells, But Every Bounce Plays a Note 🔔 #shorts
+- Video: https://www.youtube.com/shorts/5oGSwoKKGac · goes public 2:00 PM ET · 41.7s · category 10
+- Trend: "satisfying music visualizer" ball Shorts (e.g. @Loopify's song-request ball videos, 5K+ likes): every bounce plays the next note of a song; ball grows each hit. Public-domain melody only (Jingle Bells, 1857), synthesized. Ends with "Comment the next song!" (pick public-domain requests only).
+- File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/5-jingle-bells-music-ball.mp4 · generators/music_ball.py jingle
+- Instagram: posted 10:4x AM ET, media 18111478283202248
+
+## 6. We Wish You a Merry Christmas… One Bounce = One Note 🎄 #shorts
+- Video: https://www.youtube.com/shorts/YTELZeLs2Oc · goes public 6:00 PM ET · 44.3s · category 10
+- Trend: same music-ball format, string-art variant (each bounce leaves a string to the ball). Traditional melody.
+- File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/6-we-wish-strings-ball.mp4 · generators/music_ball.py wish
+- Instagram: scheduled reminder to post at 6 PM ET

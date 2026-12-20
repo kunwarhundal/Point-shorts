@@ -113,3 +113,6 @@ Channel: 24 subscribers; analytics through Dec 17 (90-day 6,370 views / 2,943 en
 - YouTube Shorts (mean.ceo Dec): one-question explainers, recurring numbered series, "public tests / visible proof" · we lean on numbered series (Physics #5, Ring Escape Lv 3, Boss vs New Guy Day 1)
 - Coming: Dec 21 Winter Solstice/Yule + Crossword Puzzle Day + Humbug Day + Flashlight Day; Dec 22 Date Nut Bread Day; Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve
 Sources: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, nationaldaycalendar.com/december/days?week=4, blog.mean.ceo/youtube-shorts-trends-december-2026
+
+## 2026-12-20 — music-visualizer ball (owner-suggested)
+- Ball bounces in a ring; each bounce = next note of a song; "comment your song request" drives comments. Only public-domain melodies (no copyrighted songs → no Content ID claims). Generator: generators/music_ball.py (modes: grow, strings). Next ideas: Carol of the Bells? (check), Ode to Joy, Für Elise, Hall of the Mountain King, Canon in D.
