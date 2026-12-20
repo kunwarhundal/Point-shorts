@@ -116,3 +116,6 @@ Sources: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, nationaldaycalendar
 
 ## 2026-12-20 — music-visualizer ball (owner-suggested)
 - Ball bounces in a ring; each bounce = next note of a song; "comment your song request" drives comments. Only public-domain melodies (no copyrighted songs → no Content ID claims). Generator: generators/music_ball.py (modes: grow, strings). Next ideas: Carol of the Bells? (check), Ode to Joy, Für Elise, Hall of the Mountain King, Canon in D.
+
+## 2026-12-20 — music marble (owner-suggested, 248K-like reference)
+- Marble hops down xylophone keys on the beat. generators/marble_music.py (add songs to SONGS). Public-domain melodies only.

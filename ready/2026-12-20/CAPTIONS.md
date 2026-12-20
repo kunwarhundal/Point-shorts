@@ -44,3 +44,9 @@
 - Trend: same music-ball format, string-art variant (each bounce leaves a string to the ball). Traditional melody.
 - File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/6-we-wish-strings-ball.mp4 · generators/music_ball.py wish
 - Instagram: scheduled reminder to post at 6 PM ET
+
+## 7. Twinkle Twinkle Little Star… Played by a Marble ⭐ #shorts
+- Video: https://www.youtube.com/shorts/6ivfTfw1cSU · goes public 1:00 PM ET · 23.3s · category 10
+- Trend: "music marble" Shorts (owner-sent @MusicMarble3D Twinkle video, 248K likes). Marble hops down 42 labelled xylophone keys landing exactly on the beat, ends in a glowing star. Public-domain melody, synthesized marimba.
+- File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/7-twinkle-marble-music.mp4 · generators/marble_music.py twinkle
+- Instagram: posted ~12:00 PM ET, media 18003221892029390
