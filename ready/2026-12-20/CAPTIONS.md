@@ -43,7 +43,7 @@
 - Video: https://www.youtube.com/shorts/YTELZeLs2Oc · goes public 6:00 PM ET · 44.3s · category 10
 - Trend: same music-ball format, string-art variant (each bounce leaves a string to the ball). Traditional melody.
 - File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/6-we-wish-strings-ball.mp4 · generators/music_ball.py wish
-- Instagram: scheduled reminder to post at 6 PM ET
+- Instagram: posted 6:00 PM ET (1440p file), media 18135171658694039
 
 ## 7. Twinkle Twinkle Little Star… Played by a Marble ⭐ #shorts
 - Video: https://www.youtube.com/shorts/FGh4X2LnMGk (1440p re-upload) · goes public 1:00 PM ET · 23.3s · category 10
