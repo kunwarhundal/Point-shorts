@@ -1,0 +1,219 @@
+{
+ "title": "Everybody binge-watches Christmas movies except me",
+ "shape": "grind",
+ "rule": "In this town, everybody watches Christmas movies all winter break, except me.",
+ "town_does": "tv",
+ "hero": {
+  "name": "Zuri",
+  "gender": "girl",
+  "thing": "running",
+  "nickname": "Popsicle"
+ },
+ "cast": [
+  {
+   "name": "Dex",
+   "role": "best friend"
+  },
+  {
+   "name": "Grandpa Otto",
+   "role": "grandpa"
+  },
+  {
+   "name": "Rocco",
+   "role": "neighbor"
+  }
+ ],
+ "event": "the Frostbite Mile",
+ "habit": "sprinting the last twenty steps to the same old lamppost every night",
+ "callback": "the goldfish with the tiny remote",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody watches Christmas movies all winter break, except me."
+  },
+  {
+   "beat": "catch",
+   "say": "Cold toes. Fast feet. Go!"
+  },
+  {
+   "beat": "rule",
+   "say": "The second school lets out, every couch in town gets a blanket and a remote."
+  },
+  {
+   "beat": "rule",
+   "say": "Nobody goes outside until New Year's. If you do, your mom calls the doctor."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman watches movies on his phone between houses."
+  },
+  {
+   "beat": "example",
+   "say": "Zero cards delivered. Since Tuesday."
+  },
+  {
+   "beat": "example",
+   "say": "The mayor cancelled the Christmas parade because it was during a movie."
+  },
+  {
+   "beat": "example",
+   "say": "Nobody even noticed."
+  },
+  {
+   "beat": "example",
+   "say": "The teacher gave us thirty movies for homework."
+  },
+  {
+   "beat": "example",
+   "say": "Extra credit for sequels."
+  },
+  {
+   "beat": "example",
+   "say": "My grandpa, Grandpa Otto, has watched the same reindeer movie forty times."
+  },
+  {
+   "beat": "example",
+   "say": "He still cries at the end."
+  },
+  {
+   "beat": "example",
+   "say": "Even the goldfish has a tiny blanket and a tiny remote!"
+  },
+  {
+   "beat": "cast",
+   "say": "My best friend Dex has a snack pile taller than his dog."
+  },
+  {
+   "beat": "cast",
+   "say": "The dog guards it."
+  },
+  {
+   "beat": "cast",
+   "say": "My neighbor Rocco hasn't stood up since the nineteenth."
+  },
+  {
+   "beat": "cast",
+   "say": "The couch is shaped like him now."
+  },
+  {
+   "beat": "nickname",
+   "say": "Rocco calls me Popsicle, because I run outside in the snow every night."
+  },
+  {
+   "beat": "line",
+   "who": "Rocco",
+   "say": "Hey Popsicle, your face is gonna freeze like that."
+  },
+  {
+   "beat": "alone",
+   "say": "Every night, while every window glows blue, I run the whole street. Alone."
+  },
+  {
+   "beat": "habit",
+   "say": "And every night, I sprint the last twenty steps to the same old lamppost."
+  },
+  {
+   "beat": "habit",
+   "say": "It has a dent from my glove."
+  },
+  {
+   "beat": "catch",
+   "say": "Cold toes. Fast feet. Go!"
+  },
+  {
+   "beat": "montage",
+   "say": "Snow, then rain, then more snow. Ten blocks a night, nine nights straight."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Otto",
+   "say": "Sit down, sweetie. You're blocking the reindeer."
+  },
+  {
+   "beat": "event",
+   "say": "Then the mayor announced the Frostbite Mile, our New Year's race against Pinehollow."
+  },
+  {
+   "beat": "event",
+   "say": "The winner keeps the Golden Mitten for a whole year."
+  },
+  {
+   "beat": "event",
+   "say": "Just one mitten."
+  },
+  {
+   "beat": "laugh",
+   "say": "When I showed up at the start line, the whole crowd laughed."
+  },
+  {
+   "beat": "line",
+   "who": "Rocco",
+   "say": "Go home, Popsicle! Movie starts at noon!"
+  },
+  {
+   "beat": "crisis",
+   "say": "The race started, and our whole town ran out of breath in one block."
+  },
+  {
+   "beat": "crisis",
+   "say": "Pinehollow was winning by half a mile. The mayor sat down in the snow."
+  },
+  {
+   "beat": "crisis",
+   "say": "He asked for a blanket."
+  },
+  {
+   "beat": "crisis",
+   "say": "And me? I was dead last."
+  },
+  {
+   "beat": "turn",
+   "say": "That's when I realized where the finish line was."
+  },
+  {
+   "beat": "turn",
+   "say": "Right under the town square lamppost. Twenty steps from the corner."
+  },
+  {
+   "beat": "catch",
+   "say": "Cold toes. Fast feet. Go!"
+  },
+  {
+   "beat": "win",
+   "say": "I passed eleven runners in twenty steps and slapped that lamppost first!"
+  },
+  {
+   "beat": "silence",
+   "say": "Nobody in the crowd made a sound. Not even a snack bag."
+  },
+  {
+   "beat": "line",
+   "who": "Dex",
+   "say": "Zuri, how did you do that?"
+  },
+  {
+   "beat": "answer",
+   "say": "While you were watching movies, I was running to that lamppost."
+  },
+  {
+   "beat": "flip",
+   "say": "Now Grandpa Otto jogs to the end of the driveway. Twice a day!"
+  },
+  {
+   "beat": "flip",
+   "say": "Dex traded his snack pile for running shoes. Rocco runs too. Behind me."
+  },
+  {
+   "beat": "twist",
+   "say": "And the goldfish? He still has the tiny remote."
+  },
+  {
+   "beat": "twist",
+   "say": "But now he swims the whole bowl, end to end!"
+  },
+  {
+   "beat": "outro",
+   "say": "Follow for a new story every day. Or the goldfish takes your remote."
+  }
+ ]
+}

@@ -16,5 +16,7 @@ Rule: a Short is a winner when its engaged views are ≥3× the channel median (
 - [x] 2026-12-20: Ring Escape LEVEL 3 — 20 rings (promised in #021) → done, #026 XZOqhlW72Gs. It asks viewers to comment "4" for Level 4 (not promised; make it if comments ask).
 - [ ] 2026-12-21: Boss vs New Guy DAY 2 — "New Guy drives the sleigh" (promised on screen in #027). Same two elf characters (generators/boss_new_guy.py), new set (sleigh/rooftops at night or snowy sky) and new gags; end with a Day 3 hook only if it'll be made.
 
+- [ ] PENDING YouTube upload: story #031 "My Whole Town Binge-Watches Christmas Movies All Break… So I Did This 🎄 #shorts" (already on Instagram). YouTube refused on 2026-12-20 2:30 PM ET: daily upload cap. File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/story-christmas-movies-except-me.mp4 — upload it public (category 24) on the next run before anything else, then put the video id in CATALOG #031.
+
 ## Viewer requests
 - "Huss huss huss but dancing" (#013) — used the "locked in" meme in #019's Lock-In Test series name.

@@ -122,3 +122,13 @@ Sources: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, nationaldaycalendar
 
 ## 2026-12-20 quality
 - pointlib.render now outputs 1440x2560, x264 slow crf 15 (owner said videos looked unclear). HQ We Wish file is 6-we-wish-strings-ball-hq.mp4 (YouTube daily upload cap hit; old YTELZeLs2Oc still scheduled 6 PM).
+
+## 2026-12-20 (daily long story run, 1:13 PM ET)
+Channel: 25 subscribers. 30-day: #001 ring escape 1,358 views / 69% viewed, #002 phones story 1,270 / 786 engaged (still best story by far), #009 word scramble 1,248, #012 crowd build 1,054 at 94.7%, #010 pick-a-gift 916. #007 elf + #013 jingle-dance stories barely served (2 views each) → stick to relatable everyday habits like #002.
+- Christmas-movie binge over winter break = universal everyday habit; Christmas Movie Marathon Day Dec 23 · USED (#031 story: everybody watches Christmas movies all break except me, grind shape, running hero, New Year's race)
+- Volume (Dec 19): POV "while everyone else is [common event], you [your thing]" format 9x usual views in sports/outdoors · same idea as today's story
+- Doomsday interview meme (Virlo 612 creators, fresh): lip-sync about being obsessed with something nobody else cares about · hero-obsession angle, audio-based, not used directly
+- Virlo rising: baby-faces montage (+55%), "do you recognize me" glow-up (+24,600%), unicorn toothpaste glow (+2,350%), barber hand-over-face (+1,750%) · face/audio based · not used
+- "In this town everyone plays GTA 6" fading (-50%, ~0/day) → the classic template is cooling; vary titles away from "In This Town"
+- Archyde Dec 7: #burrbasket winter gift hamper (39.5K videos), Jingle Bell Rock Brazil dance (753K clips), $1,000 MustEatInMyCity · idea: "brr basket" puzzle/quiz
+Sources: virlo.ai/trends, virlo.ai/trends/in-this-town-everyone-plays-gta-6-except, tryvolume.app/working, archyde.com (TikTok December 2026 trends)
