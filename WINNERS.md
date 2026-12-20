@@ -7,10 +7,14 @@ Rule: a Short is a winner when its engaged views are ≥3× the channel median (
 |---|---|---|---|---|---|---|
 | 2026-12-19 | Can the ball escape all 10 rings? 😳 (#001, nLUJR16kRZE) | 1,315 | 655 | 69.6% | 1 | Best performer so far (data through Dec 16; median engaged = 13, so not yet ≥1,000). Simple question hook + visible countdown ("N LEFT") + sound per bounce = high completion. Follow-up: #021 Level 2. |
 | 2026-12-19 | In This Town, Everyone Stares at Their Phone… (#002, w2d15Voy2TM) | 1,267 | 784 | 49.8% | 1 | Story task's video (owner-posted); most engaged views, tied on subs. |
+| 2026-12-20 | Can the ball escape all 10 rings? 😳 (#001, nLUJR16kRZE) | 1,358 | 680 | 69.3% | 1 | Still best physics performer; channel median engaged = 88 (12 videos with data, through Dec 17), so no ≥1,000 winner yet. Level 3 made today (#026). |
+| 2026-12-20 | Christmas Word Scramble (#009, 8APi-PMDNMs) | 1,248 | 569 | 58.8% | 1 | Breakout among puzzles: 3rd most views, tied most subs. Single-answer word games work → carol rebus quiz today (#025). |
+| 2026-12-20 | The Crowd Went INSANE… (#012) / Pick a Gift (#010) | 1,054 / 916 | 395 / 330 | 94.7% / 78.0% | 0 | Highest retention on the channel: short, one clear payoff. |
 | 2026-12-19 | Holiday Brain Test (#005) / Brain Test #2 (#016) | low views (analytics lag) | – | – | 0 | Most comments by far (answers like 22/28/36/42) — keep single-answer puzzles in rotation. |
 
 ## Promised follow-ups
-- [ ] 2026-12-20: Ring Escape LEVEL 3 — 20 rings (promised on screen in #021 "Level 3 tomorrow: 20 rings"). Make it slot B, new look again.
+- [x] 2026-12-20: Ring Escape LEVEL 3 — 20 rings (promised in #021) → done, #026 XZOqhlW72Gs. It asks viewers to comment "4" for Level 4 (not promised; make it if comments ask).
+- [ ] 2026-12-21: Boss vs New Guy DAY 2 — "New Guy drives the sleigh" (promised on screen in #027). Same two elf characters (generators/boss_new_guy.py), new set (sleigh/rooftops at night or snowy sky) and new gags; end with a Day 3 hook only if it'll be made.
 
 ## Viewer requests
 - "Huss huss huss but dancing" (#013) — used the "locked in" meme in #019's Lock-In Test series name.

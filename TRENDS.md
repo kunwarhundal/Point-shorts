@@ -102,3 +102,14 @@ Channel: 23 subscribers. Per-video 30-day data: #002 phones story 1,267 views / 
 - MakeTrend Dec 16 sounds: Jingle Bell Brazil dance 49.9K/day (peak), Boom Clap confetti past peak, Snowman Dance -49%
 - Fading: Panem today (-70%), Boom Clap confetti (-69%), wearing vs styling (-45%)
 Sources: virlo.ai/trends, virlo.ai/trends/2026-12, virlo.ai/trends/in-this-town-the-monster-dances-first, maketrendai.com/tiktok-trends/2026-12-16, socialpilot.co/blog/tiktok-trends
+
+## 2026-12-20 (daily Shorts run, ~7 AM ET)
+Channel: 24 subscribers; analytics through Dec 17 (90-day 6,370 views / 2,943 engaged). Per-video: #001 ring escape 1,358 views / 69% viewed, #002 phones story 1,270, #009 word scramble 1,248 (+1 sub), #012 crowd build 1,054 at 94.7% viewed, #010 pick-a-gift 916 at 78%. Median engaged 88 → no ≥1,000 winner yet. All week's comments already answered.
+- Go Caroling Day (Sun Dec 20) · date hook · USED (#025 guess the carol from pictures, public-domain carols, music-box reveal)
+- Boss vs New Guy skit (SocialPilot Dec 15: gruff boss tests nervous new hire, Dec 9 episode 1.3M views) · USED as an original animated elf skit series (#027, Day 2 promised)
+- Virlo (Dec 20): Doomsday interview meme (612 creators, fresh), Losing our baby faces (301, +55%), Do you recognize me glow up (247), eye trend acting (210), unicorn toothpaste glow (147, +2350%), Theater going insane (126), My moon my man (109, +102%), Jamaican barber hand-over-face (37, +1750%) · audio/face based · not used
+- Fading: Panem today (-78%), Boom Clap confetti (-51%), wearing vs styling (-34%), I'm With You slow-mo (-5%, peaking)
+- SocialPilot also: "In My Hood, everybody ___ except me" animated story (Dec 11-13), Vlogmas numbered series, lobster-salad parodies · noted
+- YouTube Shorts (mean.ceo Dec): one-question explainers, recurring numbered series, "public tests / visible proof" · we lean on numbered series (Physics #5, Ring Escape Lv 3, Boss vs New Guy Day 1)
+- Coming: Dec 21 Winter Solstice/Yule + Crossword Puzzle Day + Humbug Day + Flashlight Day; Dec 22 Date Nut Bread Day; Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve
+Sources: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, nationaldaycalendar.com/december/days?week=4, blog.mean.ceo/youtube-shorts-trends-december-2026
