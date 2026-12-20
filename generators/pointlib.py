@@ -308,23 +308,29 @@ class Track:
 
 
 # ---------------------------------------------------------------- render
-def render(draw_frame, dur, track, out):
-    """draw_frame(cr, t) for every frame -> H.264/AAC mp4."""
+SCALE = 4 / 3   # render 1080x1920 layouts at 1440x2560: sharper, and YouTube serves Shorts >=1440p in its higher-quality codec
+
+
+def render(draw_frame, dur, track, out, scale=None):
+    """draw_frame(cr, t) for every frame (in 1080x1920 coordinates) -> H.264/AAC mp4."""
+    sc = SCALE if scale is None else scale
+    ow, oh = int(round(W * sc / 2) * 2), int(round(H * sc / 2) * 2)
     tmpd = tempfile.mkdtemp()
     wav = os.path.join(tmpd, "a.wav")
     track.write(wav)
     nf = int(round(dur * FPS))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra",
-           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav,
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out]
+           "-s", f"{ow}x{oh}", "-r", str(FPS), "-i", "-", "-i", wav,
+           "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-profile:v", "high",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest",
+           "-movflags", "+faststart", out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, ow, oh)
     for f in range(nf):
         cr = cairo.Context(surf)
+        cr.scale(sc, sc)
         draw_frame(cr, f / FPS)
         surf.flush()
         p.stdin.write(bytes(surf.get_data()))
     p.stdin.close()
     p.wait()
-    return out

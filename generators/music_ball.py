@@ -127,8 +127,8 @@ def make_draw(cfg, frames, hits, end_t):
     hit_t = [h[0] for h in hits]
     rnd = random.Random(1)
     snow = [(rnd.uniform(0, W), rnd.uniform(0, H), rnd.uniform(1.5, 4.5), rnd.uniform(25, 70)) for _ in range(70)]
-    bgs = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    bc = cairo.Context(bgs)
+    bgs = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(round(W * pl.SCALE / 2) * 2), int(round(H * pl.SCALE / 2) * 2))
+    bc = cairo.Context(bgs); bc.scale(pl.SCALE, pl.SCALE)
     pl.bg_gradient(bc, *cfg["bg"])
     g = cairo.RadialGradient(RC[0], RC[1], 50, RC[0], RC[1], 700)
     g.add_color_stop_rgba(0, *hexc(cfg["ring"], 0.10)); g.add_color_stop_rgba(1, *hexc(cfg["ring"], 0))
@@ -136,7 +136,7 @@ def make_draw(cfg, frames, hits, end_t):
     nh = len(hits)
 
     def draw(cr, t):
-        cr.set_source_surface(bgs); cr.paint()
+        cr.save(); cr.identity_matrix(); cr.set_source_surface(bgs); cr.paint(); cr.restore()
         fi = min(int(t * FPS), len(frames) - 1)
         k = int(np.searchsorted(hit_t, t, side="right"))  # hits so far
         since = t - hit_t[k - 1] if k else 9

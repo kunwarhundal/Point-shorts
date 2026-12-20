@@ -130,8 +130,8 @@ def make_draw(cfg, keys, end_t):
     pl.FONT = "Poppins"
     rnd = random.Random(5)
     stars = [(rnd.uniform(0, W), rnd.uniform(0, H * 1.6), rnd.uniform(1, 3.2), rnd.uniform(0, 6.28)) for _ in range(140)]
-    bgs = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    bc = cairo.Context(bgs)
+    bgs = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(round(W * pl.SCALE / 2) * 2), int(round(H * pl.SCALE / 2) * 2))
+    bc = cairo.Context(bgs); bc.scale(pl.SCALE, pl.SCALE)
     pl.bg_gradient(bc, "#1a1446", "#050414")
     land_t = [k["t"] for k in keys]
     nk = len(keys)
@@ -144,7 +144,7 @@ def make_draw(cfg, keys, end_t):
         return np.mean(ys) - 860
 
     def draw(cr, t):
-        cr.set_source_surface(bgs); cr.paint()
+        cr.save(); cr.identity_matrix(); cr.set_source_surface(bgs); cr.paint(); cr.restore()
         cy = cam(t)
         # parallax stars
         for (x, y, s, ph) in stars:

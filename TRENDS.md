@@ -119,3 +119,6 @@ Sources: virlo.ai/trends, socialpilot.co/blog/tiktok-trends, nationaldaycalendar
 
 ## 2026-12-20 — music marble (owner-suggested, 248K-like reference)
 - Marble hops down xylophone keys on the beat. generators/marble_music.py (add songs to SONGS). Public-domain melodies only.
+
+## 2026-12-20 quality
+- pointlib.render now outputs 1440x2560, x264 slow crf 15 (owner said videos looked unclear). HQ We Wish file is 6-we-wish-strings-ball-hq.mp4 (YouTube daily upload cap hit; old YTELZeLs2Oc still scheduled 6 PM).
