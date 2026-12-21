@@ -132,3 +132,15 @@ Channel: 25 subscribers. 30-day: #001 ring escape 1,358 views / 69% viewed, #002
 - "In this town everyone plays GTA 6" fading (-50%, ~0/day) → the classic template is cooling; vary titles away from "In This Town"
 - Archyde Dec 7: #burrbasket winter gift hamper (39.5K videos), Jingle Bell Rock Brazil dance (753K clips), $1,000 MustEatInMyCity · idea: "brr basket" puzzle/quiz
 Sources: virlo.ai/trends, virlo.ai/trends/in-this-town-everyone-plays-gta-6-except, tryvolume.app/working, archyde.com (TikTok December 2026 trends)
+
+## 2026-12-21 (daily Shorts run, ~7 AM ET)
+Channel: 28 subscribers; analytics through Dec 18 (90-day 18,395 views / 8,504 engaged; Dec 18 alone 12,025). Per-video: story #018 2,317 views; #001 ring escape 1,395 / 69%; #013 jingle-dance story 3 subs; #008 saw-split 2 subs; #005 brain test 6 comments. No ≥3×-median winner yet (median engaged 527).
+- Winter Solstice / longest night + National Flashlight Day (Mon Dec 21) · USED (#033 "What's in the dark?" flashlight guess quiz)
+- "0 to 100 percent" loading-bar glow-up (Hashtag Daily Trends, Dec 17, from Virlo data) · USED (#034 gingerbread house loading, stalls at 99%)
+- Virlo (Dec 21): Doomsday interview meme (608 creators, fresh), Losing our baby faces (256, +34%), "do you recognize me" glow-up (205, +1,477%), unicorn toothpaste glow (151, +2,057%), eye-trend acting (144, +1,700%), I'm With You slow-mo (138, peaking), Theater going insane (124), My moon my man (112, +75%), Lalala Pipipi CapCut animation (82, new) · face/audio based · not used
+- Fading: Panem today (-84%), Boom Clap confetti (-38%), Wearing vs Styling (-28%)
+- Tokchart (Dec 21): #theyearontiktok +128% (rank 1) → year-recap format rising; idea: "2026 in 20 seconds" / "this channel's year" style recap around Dec 28-31
+- Hashtag Daily Trends also: piggyback flip, Thank You Baby dance, Nostalgic POV montage, 0-100 loading glow-up
+- Boss vs New Guy: Day 2 made (#035), Day 3 promised (cookies) for Dec 22
+- Coming: Dec 22 Date Nut Bread Day; Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve (Santa tracker interest); year-end recap formats from Dec 26
+Sources: virlo.ai/trends, tokchart.com/tiktok-trending-hashtags, hashtagdailytrends.com/tiktok-trends-december-2026, ypulse.com/article/2026/12/18/the-top-10-viral-moments-of-2026, nationaldaycalendar.com/december/days?week=4

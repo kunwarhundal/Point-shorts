@@ -9,3 +9,4 @@ Targets: first milestone 500 subs + 3M Shorts views (90 days); full YPP 1,000 su
 | 2026-12-19 (3 PM) | 23 | (no new analytics since morning) | 4.6% / – | 2.3% / – | story #023 posted; 23 Shorts total |
 | 2026-12-20 | 24 | 6,370 (2,943 engaged; data through Dec 17) | 4.8% / 0.21% | 2.4% / 0.06% | 27 Shorts uploaded so far (4 scheduled today) |
 | 2026-12-20 (2:30 PM) | 25 | (no new analytics) | 5.0% / – | 2.5% / – | story #031 made; YouTube upload blocked by daily cap, posted to Instagram |
+| 2026-12-21 | 28 | 18,395 (8,504 engaged; data through Dec 18) | 5.6% / 0.61% | 2.8% / 0.18% | Dec 18 = 12,025 views (best day). #031 story uploaded; 4 Shorts scheduled today (#032-#035) |

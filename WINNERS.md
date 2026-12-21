@@ -10,13 +10,16 @@ Rule: a Short is a winner when its engaged views are ≥3× the channel median (
 | 2026-12-20 | Can the ball escape all 10 rings? 😳 (#001, nLUJR16kRZE) | 1,358 | 680 | 69.3% | 1 | Still best physics performer; channel median engaged = 88 (12 videos with data, through Dec 17), so no ≥1,000 winner yet. Level 3 made today (#026). |
 | 2026-12-20 | Christmas Word Scramble (#009, 8APi-PMDNMs) | 1,248 | 569 | 58.8% | 1 | Breakout among puzzles: 3rd most views, tied most subs. Single-answer word games work → carol rebus quiz today (#025). |
 | 2026-12-20 | The Crowd Went INSANE… (#012) / Pick a Gift (#010) | 1,054 / 916 | 395 / 330 | 94.7% / 78.0% | 0 | Highest retention on the channel: short, one clear payoff. |
+| 2026-12-21 | Can the ball escape all 10 rings? 😳 (#001) | 1,395 | 700 | 69.0% | 1 | Still best physics/puzzle performer. Median engaged now 527 (18 videos, data through Dec 18) → 3× = 1,580, so no winner yet. Top overall: story #018 sleeps-through-winter-break 2,317 views / 962 engaged. #008 saw-split overflow 616 engaged + 2 subs (most subs among daily Shorts) → splitting/escalation physics is a candidate for a Part 2. #005 brain test now 6 comments (most). |
 | 2026-12-19 | Holiday Brain Test (#005) / Brain Test #2 (#016) | low views (analytics lag) | – | – | 0 | Most comments by far (answers like 22/28/36/42) — keep single-answer puzzles in rotation. |
 
 ## Promised follow-ups
 - [x] 2026-12-20: Ring Escape LEVEL 3 — 20 rings (promised in #021) → done, #026 XZOqhlW72Gs. It asks viewers to comment "4" for Level 4 (not promised; make it if comments ask).
-- [ ] 2026-12-21: Boss vs New Guy DAY 2 — "New Guy drives the sleigh" (promised on screen in #027). Same two elf characters (generators/boss_new_guy.py), new set (sleigh/rooftops at night or snowy sky) and new gags; end with a Day 3 hook only if it'll be made.
+- [x] 2026-12-21: Boss vs New Guy DAY 2 — "New Guy drives the sleigh" (promised on screen in #027). Same two elf characters (generators/boss_new_guy.py), new set (sleigh/rooftops at night or snowy sky) and new gags; end with a Day 3 hook only if it'll be made. → done, #035 BmAjGk53AE0 (sleigh, night-sky set).
+- [ ] 2026-12-22: Boss vs New Guy DAY 3 — "New Guy bakes the cookies" (promised on screen + description in #035). Same two elves (import boss_new_guy.py like boss_new_guy2.py), NEW set: bakery kitchen (oven, flour, cookie trays); gags e.g. giant flour cloud, cookie-cutter mishap, oven timer panic; wholesome twist. Only promise Day 4 if it'll be made (Christmas Eve Dec 24 is a natural finale).
+- [ ] 2026-12-22: Physics #7 (promised on screen in #032; the physics slot is daily anyway).
 
-- [ ] PENDING YouTube upload: story #031 "My Whole Town Binge-Watches Christmas Movies All Break… So I Did This 🎄 #shorts" (already on Instagram). YouTube refused on 2026-12-20 2:30 PM ET: daily upload cap. File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/story-christmas-movies-except-me.mp4 — upload it public (category 24) on the next run before anything else, then put the video id in CATALOG #031.
+- [x] DONE 2026-12-21 (zNt5doSz19Q, public): story #031 "My Whole Town Binge-Watches Christmas Movies All Break… So I Did This 🎄 #shorts" (already on Instagram). YouTube refused on 2026-12-20 2:30 PM ET: daily upload cap. File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/story-christmas-movies-except-me.mp4 — upload it public (category 24) on the next run before anything else, then put the video id in CATALOG #031.
 
 ## Viewer requests
 - "Huss huss huss but dancing" (#013) — used the "locked in" meme in #019's Lock-In Test series name.
