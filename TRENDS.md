@@ -144,3 +144,12 @@ Channel: 28 subscribers; analytics through Dec 18 (90-day 18,395 views / 8,504 e
 - Boss vs New Guy: Day 2 made (#035), Day 3 promised (cookies) for Dec 22
 - Coming: Dec 22 Date Nut Bread Day; Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve (Santa tracker interest); year-end recap formats from Dec 26
 Sources: virlo.ai/trends, tokchart.com/tiktok-trending-hashtags, hashtagdailytrends.com/tiktok-trends-december-2026, ypulse.com/article/2026/12/18/the-top-10-viral-moments-of-2026, nationaldaycalendar.com/december/days?week=4
+
+## 2026-12-21 (daily long story run, 1:13 PM ET)
+Channel: 31 subscribers. 30-day engaged views: the 4 top Shorts are ALL stories — #018 winter-break sleep 2,317 views / 962 engaged, #013 jingle dance 859 engaged (+3 subs, most), #002 phones 788, #007 tiny elf 784 (+2 subs). Puzzles/physics trail (#001 700). → Stories are the channel's engine; keep one a day and keep them relatable.
+- Christmas cookies / holiday treats everywhere on TikTok (viral cookie hacks, snowman cookie trend, Grinch brownies) + the "everybody eats X except me" gross-food card (2.4M) · USED (#036: whole town eats Christmas cookies for every meal; Wren "Carrot" eats soup; Christmas Eve sugar crash, soup saves it; backfire shape, `candy` + `cooking`)
+- Virlo (Dec 21): Lalala Pipipi CapCut character animation (83 creators, fresh), "do you recognize me" glow-up (226), unicorn toothpaste glow (206, +1,960%), Wearing vs Styling (107, -22%), Boom Clap confetti (63, -23%, NYE) · mostly face/audio · Lalala Pipipi = idea for a rhythmic character-animation Short
+- Startups.co.uk (Dec): Deck the Halls x Blow the Whistle remix dance; "Why would I deceive you?" and "He wanna pay full price" (not kid-safe, skip)
+- Tokchart: #theyearontiktok rising → year-recap formats from Dec 26
+- Coming: Dec 23 Festivus + Movie Marathon Day; Dec 24 Christmas Eve (our story is set on it, good timing)
+Sources: virlo.ai/trends, startups.co.uk/news/social-media-trends-december-2026/, hashtagdailytrends.com/tiktok-trends-december-2026/, tokchart.com/tiktok-trending-hashtags, distractify.com/p/christmas-cookie-recipes-tiktok, dexerto.com (snowman cookie trend)

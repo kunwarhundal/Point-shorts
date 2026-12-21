@@ -12,6 +12,7 @@ Rule: a Short is a winner when its engaged views are ≥3× the channel median (
 | 2026-12-20 | The Crowd Went INSANE… (#012) / Pick a Gift (#010) | 1,054 / 916 | 395 / 330 | 94.7% / 78.0% | 0 | Highest retention on the channel: short, one clear payoff. |
 | 2026-12-21 | Can the ball escape all 10 rings? 😳 (#001) | 1,395 | 700 | 69.0% | 1 | Still best physics/puzzle performer. Median engaged now 527 (18 videos, data through Dec 18) → 3× = 1,580, so no winner yet. Top overall: story #018 sleeps-through-winter-break 2,317 views / 962 engaged. #008 saw-split overflow 616 engaged + 2 subs (most subs among daily Shorts) → splitting/escalation physics is a candidate for a Part 2. #005 brain test now 6 comments (most). |
 | 2026-12-19 | Holiday Brain Test (#005) / Brain Test #2 (#016) | low views (analytics lag) | – | – | 0 | Most comments by far (answers like 22/28/36/42) — keep single-answer puzzles in rotation. |
+| 2026-12-21 | Stories dominate (#018 sleep 962 engaged, #013 jingle dance 859 + 3 subs, #002 phones 788, #007 elf 784 + 2 subs) | – | – | – | 31 total | Top 4 engaged Shorts are all stories; still no ≥3×-median winner. Story #036 cookies (backfire) made today. |
 
 ## Promised follow-ups
 - [x] 2026-12-20: Ring Escape LEVEL 3 — 20 rings (promised in #021) → done, #026 XZOqhlW72Gs. It asks viewers to comment "4" for Level 4 (not promised; make it if comments ask).

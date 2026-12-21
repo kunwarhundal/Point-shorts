@@ -1,0 +1,209 @@
+{
+ "title": "Everyone Eats Christmas Cookies for Every Meal… I Eat Soup",
+ "shape": "backfire",
+ "rule": "In this town, everybody eats Christmas cookies for every meal, except me.",
+ "town_does": "candy",
+ "hero": {
+  "name": "Wren",
+  "gender": "girl",
+  "thing": "cooking",
+  "nickname": "Carrot"
+ },
+ "cast": [
+  {
+   "name": "Ozzie",
+   "role": "brother"
+  },
+  {
+   "name": "Grandma Ines",
+   "role": "grandma"
+  },
+  {
+   "name": "Jasper",
+   "role": "neighbor"
+  },
+  {
+   "name": "Doctor Pell",
+   "role": "doctor"
+  }
+ ],
+ "habit": "stirring grandma's old soup pot every night in the driveway",
+ "callback": "the dog with the cookie crumbs on his nose",
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "In this town, everybody eats Christmas cookies for every meal, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "On December first, every oven in town goes on. It stays on till New Year's."
+  },
+  {
+   "beat": "rule",
+   "say": "Cookies for breakfast. Cookies for lunch. Cookie soup for dinner."
+  },
+  {
+   "beat": "rule",
+   "say": "One rule. You never, ever say no to a cookie."
+  },
+  {
+   "beat": "example",
+   "say": "The mailman trades every letter for a cookie."
+  },
+  {
+   "beat": "example",
+   "say": "Still waiting on my birthday card."
+  },
+  {
+   "beat": "example",
+   "say": "The teacher grades our tests in frosting."
+  },
+  {
+   "beat": "example",
+   "say": "I got a sprinkle minus."
+  },
+  {
+   "beat": "example",
+   "say": "The mayor ate forty cookies during his big speech."
+  },
+  {
+   "beat": "example",
+   "say": "It was a very short speech."
+  },
+  {
+   "beat": "example",
+   "say": "Even the dog wears crumbs on his nose like a medal!"
+  },
+  {
+   "beat": "alone",
+   "say": "Me? I eat soup. Real soup. With carrots in it."
+  },
+  {
+   "beat": "alone",
+   "say": "At lunch, the whole school goes quiet when I open my thermos."
+  },
+  {
+   "beat": "alone",
+   "say": "Then they laugh. For eleven minutes."
+  },
+  {
+   "beat": "nickname",
+   "say": "So they call me Carrot."
+  },
+  {
+   "beat": "line",
+   "who": "Jasper",
+   "say": "Hey Carrot, your lunch is looking at me."
+  },
+  {
+   "beat": "line",
+   "who": "Jasper",
+   "say": "Rabbits eat outside, Carrot."
+  },
+  {
+   "beat": "example",
+   "say": "Then he put a carrot in my backpack. Every pocket. Twelve carrots."
+  },
+  {
+   "beat": "habit",
+   "say": "Every night I stir Grandma Ines's old soup pot in the driveway."
+  },
+  {
+   "beat": "plant",
+   "say": "Grandma always says one thing."
+  },
+  {
+   "beat": "plant",
+   "who": "Grandma Ines",
+   "say": "One spoon fixes ten cookies."
+  },
+  {
+   "beat": "plant",
+   "say": "My little brother Ozzie eats cookies too. But he made me a promise."
+  },
+  {
+   "beat": "line",
+   "who": "Ozzie",
+   "say": "On Christmas Eve, I'll try one spoon. Pinky swear."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came Christmas Eve. Day twenty four of cookies."
+  },
+  {
+   "beat": "crisis",
+   "say": "At six o'clock, the mayor lay down in the town square. Mid-sentence."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then the teacher. Then the mailman. Then the whole street."
+  },
+  {
+   "beat": "crisis",
+   "say": "A sugar crash. Three hundred people asleep on the sidewalk. On Christmas Eve."
+  },
+  {
+   "beat": "line",
+   "who": "Doctor Pell",
+   "say": "This town needs real food. Tonight."
+  },
+  {
+   "beat": "line",
+   "say": "I carried the soup pot door to door."
+  },
+  {
+   "beat": "line",
+   "say": "Zero doors opened."
+  },
+  {
+   "beat": "line",
+   "who": "Jasper",
+   "say": "No way, Carrot. I'd rather sleep."
+  },
+  {
+   "beat": "turn",
+   "say": "Then a tiny hand pulled my sleeve. Ozzie. Pinky swear."
+  },
+  {
+   "beat": "turn",
+   "say": "One spoon. He jumped up and danced on the couch!"
+  },
+  {
+   "beat": "reveal",
+   "say": "Grandma was right. Again."
+  },
+  {
+   "beat": "reveal",
+   "who": "Grandma Ines",
+   "say": "One spoon fixes ten cookies."
+  },
+  {
+   "beat": "win",
+   "say": "By midnight, I had served two hundred bowls of soup."
+  },
+  {
+   "beat": "flip",
+   "say": "The whole town cheered in the square, wide awake for Christmas!"
+  },
+  {
+   "beat": "flip",
+   "say": "Now every house has a soup pot next to the cookie jar."
+  },
+  {
+   "beat": "flip",
+   "say": "Jasper had three bowls. He asked for extra carrots."
+  },
+  {
+   "beat": "twist",
+   "say": "Well, almost everybody. The dog still wears his crumbs."
+  },
+  {
+   "beat": "twist",
+   "say": "And Grandma Ines? Turns out she invented cookie soup. Every night. Secretly."
+  },
+  {
+   "beat": "outro",
+   "say": "Follow for a new story every day. Or Jasper gets your carrots."
+  }
+ ]
+}
