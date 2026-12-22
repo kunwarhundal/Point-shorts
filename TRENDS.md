@@ -153,3 +153,13 @@ Channel: 31 subscribers. 30-day engaged views: the 4 top Shorts are ALL stories 
 - Tokchart: #theyearontiktok rising → year-recap formats from Dec 26
 - Coming: Dec 23 Festivus + Movie Marathon Day; Dec 24 Christmas Eve (our story is set on it, good timing)
 Sources: virlo.ai/trends, startups.co.uk/news/social-media-trends-december-2026/, hashtagdailytrends.com/tiktok-trends-december-2026/, tokchart.com/tiktok-trending-hashtags, distractify.com/p/christmas-cookie-recipes-tiktok, dexerto.com (snowman cookie trend)
+
+## 2026-12-22 (daily Shorts run, ~7 AM ET)
+Channel: 32 subscribers; analytics through Dec 19 (90-day 23,594 views / 10,721 engaged). Per-video 30d: stories still top (#018 966 engaged, #013 861 + 3 subs), #001 ring escape 712 (69%), #008 saw-split 622 + 2 subs, #014 Read the Eyes 610 engaged at 78% viewed, #005 brain test 6 comments. Median engaged 464 → no ≥3× winner yet.
+- Virlo (Dec 22): Doomsday movie interview meme 642 creators (+7,033%, biggest, lip-sync/face), unicorn toothpaste glow 187 (+1,338%), **eye trend acting challenge 148 (+1,245%)** · USED (#039 Read the Eyes #2, reindeer edition — also follows up our 78%-retention #014)
+- Virlo: **"Theater going insane" Gemini/CapCut template 117 (+11,600%)** (audience cheers wildly at something on screen) · USED (#040 theater erupts when Pip the penguin sticks the landing on attempt 3; also our best-retention format, #012 crowd build 87%)
+- Virlo: "In this town everybody's easy except me and my bros" 203 (new), Lalala Pipipi animation 80 (new), My Moon My Man 95 (peak); fading: baby faces -35%, "do you recognize me" -35%, I'm With You -31%, Wearing vs Styling -27%, Boom Clap -25%
+- SocialPilot (Dec 15-25): $54 lobster salad parody (biggest format; adult/brand), "In My Hood" animated story (stories task), Boss vs New Guy rising on Creative Center (#bluecollarcomedy) · our series Day 3 today (#038), Vlogmas (2.88M), rising sounds "Deck the Halls x Blow the Whistle"
+- Year-in-review recaps everywhere (CNN/KRDO 23 memes of 2026, #theyearontiktok) → plan a "Poińt's year in 20 seconds"/best-of recap ~Dec 28-31
+- Coming: Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve / NORAD Santa tracker (Boss vs New Guy Day 4 finale "meets Santa" fits); Dec 26+ recap formats
+Sources: virlo.ai/trends, virlo.ai/trending/2026-12-19, socialpilot.co/blog/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026/, krdo.com (23 memes of 2026), tokchart.com/tiktok-trending-sounds/united-states, searchenginejournal.com (Santa tracker)
