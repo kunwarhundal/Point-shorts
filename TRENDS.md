@@ -163,3 +163,9 @@ Channel: 32 subscribers; analytics through Dec 19 (90-day 23,594 views / 10,721 
 - Year-in-review recaps everywhere (CNN/KRDO 23 memes of 2026, #theyearontiktok) → plan a "Poińt's year in 20 seconds"/best-of recap ~Dec 28-31
 - Coming: Dec 23 Festivus + Christmas Movie Marathon Day; Dec 24 Christmas Eve / NORAD Santa tracker (Boss vs New Guy Day 4 finale "meets Santa" fits); Dec 26+ recap formats
 Sources: virlo.ai/trends, virlo.ai/trending/2026-12-19, socialpilot.co/blog/tiktok-trends, blog.mean.ceo/youtube-shorts-trends-december-2026/, krdo.com (23 memes of 2026), tokchart.com/tiktok-trending-sounds/united-states, searchenginejournal.com (Santa tracker)
+
+## 2026-12-22 (story run, ~1:15 PM ET)
+- Virlo (TikTok, last 7 days): Doomsday movie interview meme +7,033% (642 creators); Theater going insane +11,600%; Eye trend acting challenge +1,245%; Unicorn toothpaste glow +1,338%; "In this town everybody's ___ except me and my bros" (203 creators, new this week) — the town format is still alive. No fresh Christmas format listed; Dec 3 "everyone gets a sweater" town trend already peaked.
+- YouTube Shorts (Anijam, Dec): "He Wanna Pay Full Price" lip-sync, "GTA 6 in real life", "glue of the friend group" POV skit.
+- Seasonal: Christmas hauls / advent-calendar "little treats" content everywhere; "while y'all are opening presents" meme format; 3 days to Christmas → opening-presents-early angle is the most relatable premise this week.
+- Used today: story #041 "3 Days Before Christmas, My Town Opened Every Present… But Not Me" (mystery, empty gift box, together-ending), written to the new PLAYBOOK spirit (problem in line 1, one town example) while passing the tool gate (~70 s).

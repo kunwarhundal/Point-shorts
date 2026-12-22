@@ -1,7 +1,7 @@
 {
- "title": "My Whole Town Opened Their Presents Early, Except Me",
+ "title": "3 Days Before Christmas, My Town Opened Every Present… But Not Me",
  "shape": "mystery",
- "rule": "Three days before Christmas, the whole town opened every present, except me.",
+ "rule": "In this town, everybody opened their presents early, except me.",
  "town_does": "party",
  "hero": {
   "name": "Juno",
@@ -183,7 +183,23 @@
  "lines": [
   {
    "beat": "hook",
-   "say": "Three days before Christmas, my whole town opened every single present. Except me."
+   "say": "In this town, everybody opened their presents early, except me."
+  },
+  {
+   "beat": "rule",
+   "say": "Here, the second a gift shows up, you rip it open. Even three days before Christmas."
+  },
+  {
+   "beat": "rule",
+   "say": "Keep one wrapped, and they call you Slowpoke. Forever."
+  },
+  {
+   "beat": "example",
+   "say": "Our dog unwrapped his bone on the porch. Then he unwrapped the neighbor's."
+  },
+  {
+   "beat": "line",
+   "say": "Nobody stopped him."
   },
   {
    "beat": "crisis",
@@ -196,11 +212,16 @@
   },
   {
    "beat": "plant",
-   "say": "But Grandpa Moe wrote a note on my gift box. Wait for Christmas."
+   "say": "But Grandpa Moe wrote a note on my gift box."
+  },
+  {
+   "beat": "line",
+   "say": "Wait for Christmas.",
+   "who": "Grandpa Moe"
   },
   {
    "beat": "alone",
-   "say": "So I guarded that gift box all night."
+   "say": "So I guarded that gift box all night, with a flashlight and a frying pan."
   },
   {
    "beat": "crisis",
@@ -208,7 +229,7 @@
   },
   {
    "beat": "line",
-   "say": "My back still hurts."
+   "say": "He tripped over me. Twice."
   },
   {
    "beat": "line",
@@ -220,12 +241,24 @@
    "say": "That's my sister. She shook it eleven times."
   },
   {
+   "beat": "line",
+   "say": "Wait for Christmas."
+  },
+  {
+   "beat": "line",
+   "say": "I said it to myself all day. Out loud. Dexter hated it."
+  },
+  {
    "beat": "crisis",
    "say": "Then came Christmas morning. And the whole town woke up to nothing."
   },
   {
    "beat": "crisis",
    "say": "No presents. No surprises. Even Dexter cried."
+  },
+  {
+   "beat": "line",
+   "say": "Loudly."
   },
   {
    "beat": "crisis",
@@ -237,11 +270,11 @@
   },
   {
    "beat": "turn",
-   "say": "So I let Dexter open it."
+   "say": "So I let Dexter open it. He'd waited long enough. Ten minutes."
   },
   {
    "beat": "silence",
-   "say": "Nobody made a sound."
+   "say": "Three hundred people. Not one sound."
   },
   {
    "beat": "line",
@@ -254,15 +287,23 @@
   },
   {
    "beat": "reveal",
-   "say": "The whole town was together. For the first time all year!"
+   "say": "The whole town was together in my yard. For the first time all year!"
   },
   {
    "beat": "win",
    "say": "Grandpa Moe turned on the music, and everybody danced in the snow!"
   },
   {
+   "beat": "line",
+   "say": "Even Dexter. Badly."
+  },
+  {
    "beat": "twist",
-   "say": "Best empty box I ever got. Next year, I'm guarding two."
+   "say": "Everybody opened their presents early. I opened mine last, and got the whole town."
+  },
+  {
+   "beat": "outro",
+   "say": "Follow for a new story every day. Or Posy shakes your presents too."
   }
  ]
 }
