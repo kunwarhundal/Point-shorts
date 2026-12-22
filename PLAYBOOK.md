@@ -1,0 +1,23 @@
+# Poińt playbook (from 2026-12-22; one-week test, review 2026-12-29)
+
+Every task reads this first. It overrides older notes.
+
+## Schedule: 3 a day at most
+- 12:00 PM ET: Short 1 · about 2-3 PM ET: story · 8:00 PM ET: Short 2.
+- Count what is already scheduled in ready/<date>/CAPTIONS.md and only make what is missing.
+
+## What the data says (YouTube analytics through Dec 19)
+- Views come in one burst: most Shorts get 1,000-1,300 views within a day, then stop. Volume does not fix that; holding viewers does.
+- Stories lose people at seconds 5-10. Viewers still watching at 5s -> 10s: sleep 96% -> 58%, grandma 104% -> 64%, jingle 105% -> 69%, phones 112% -> 86%, elf 116% -> 86% (over 100% = replays). That is exactly where the town rules and examples start.
+- Every story so far opened the same way: "In this town, everybody X, except me" -> rule -> mailman -> teacher -> mayor. Stop doing that.
+- Share of views that got past the first seconds: stories mostly about 60%, ring escape and ball split 50%, Read the Eyes 47%, crowd build 39% (but 87% average viewed), find-the-odd-one / twins / memory 25-35%.
+
+## Rules
+1. No find-the-odd-one, find-the-twins, memory, "Level 3 is EVIL" or fact-list Shorts.
+2. Stories: 35-50 seconds, 130-175 words, 16-22 lines. The problem is in line 1, someone acts against the hero by second 5, and something changes at least every 5 seconds. No rule list. At most one town example. No mailman/teacher/mayor/goldfish run.
+3. Every Short: the action is already moving on frame 1. No title card, no intro, no countdown before it starts. The question is on screen in the first second.
+4. Length 18-35 seconds for the two non-story Shorts. End on the payoff, no long end card (one short line, 1.5 s at most).
+5. Formats to use: physics with a clear goal (escape, fill, split), a crowd reacting to a third-try success, character comedy, Read the Eyes. Rotate; never the same format on two days running unless a follow-up was promised.
+
+## Weekly check
+Compare Shorts made from 2026-12-22 on with the older ones: views, engaged views / views, average viewed, and the 5s -> 10s drop. Keep what improved, drop what did not. Judge a Short only once it is at least 3 days old.

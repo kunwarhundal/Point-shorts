@@ -9,3 +9,4 @@ date ET | title | file link | Instagram media id
 2026-12-20 | My Whole Town Binge-Watches Christmas Movies All Break… So I Did This 🎄 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/story-christmas-movies-except-me.mp4 | 18001540809111828
 2026-12-20 | We Wish You a Merry Christmas… One Bounce = One Note 🎄 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-20/6-we-wish-strings-ball-hq.mp4 | 18135171658694039
 2026-12-21 | Everyone Here Eats Christmas Cookies for Every Meal… I Eat Soup 🍪 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-21/story-cookies-for-every-meal.mp4 | 18674335228029023
+2026-12-22 | 600 Marbles, 10 Rows of Pegs… Will They Draw a Bell Curve? | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-22/1-galton-bell-curve.mp4 | posted 10:09 AM ET (id not logged)

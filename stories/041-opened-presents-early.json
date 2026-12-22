@@ -1,0 +1,268 @@
+{
+ "title": "My Whole Town Opened Their Presents Early, Except Me",
+ "shape": "mystery",
+ "rule": "Three days before Christmas, the whole town opened every present, except me.",
+ "town_does": "party",
+ "hero": {
+  "name": "Juno",
+  "gender": "girl",
+  "thing": "dancing",
+  "nickname": "Slowpoke"
+ },
+ "cast": [
+  {
+   "name": "Posy",
+   "role": "sister"
+  },
+  {
+   "name": "Dexter",
+   "role": "neighbor"
+  },
+  {
+   "name": "Grandpa Moe",
+   "role": "grandpa"
+  }
+ ],
+ "habit": "guarding the gift box",
+ "callback": "the empty box",
+ "pieces": [
+  {
+   "name": "gift box",
+   "use": "big",
+   "size": 3.4,
+   "parts": [
+    {
+     "id": "box",
+     "shape": "box",
+     "size": [
+      3,
+      2.4,
+      3
+     ],
+     "color": "#d62839",
+     "at": [
+      0,
+      1.2,
+      0
+     ]
+    },
+    {
+     "id": "lid",
+     "shape": "box",
+     "size": [
+      3.3,
+      0.6,
+      3.3
+     ],
+     "color": "#b51d2e",
+     "at": [
+      0,
+      1.5,
+      0
+     ],
+     "parent": "box"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.6,
+      2.45,
+      3.05
+     ],
+     "color": "#ffd23f",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "parent": "box"
+    },
+    {
+     "shape": "box",
+     "size": [
+      3.05,
+      2.45,
+      0.6
+     ],
+     "color": "#ffd23f",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "parent": "box"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.62,
+      0.64,
+      3.34
+     ],
+     "color": "#ffd23f",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "parent": "lid"
+    },
+    {
+     "shape": "box",
+     "size": [
+      3.34,
+      0.64,
+      0.62
+     ],
+     "color": "#ffd23f",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "parent": "lid"
+    },
+    {
+     "shape": "egg",
+     "size": [
+      1.3,
+      0.7,
+      0.6
+     ],
+     "color": "#ffe27a",
+     "at": [
+      -0.65,
+      0.6,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      -20
+     ],
+     "parent": "lid"
+    },
+    {
+     "shape": "egg",
+     "size": [
+      1.3,
+      0.7,
+      0.6
+     ],
+     "color": "#ffe27a",
+     "at": [
+      0.65,
+      0.6,
+      0
+     ],
+     "turn": [
+      0,
+      0,
+      20
+     ],
+     "parent": "lid"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "color": "#ffb703",
+     "at": [
+      0,
+      0.55,
+      0.1
+     ],
+     "parent": "lid"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "Three days before Christmas, my whole town opened every single present. Except me."
+  },
+  {
+   "beat": "crisis",
+   "say": "By breakfast, there was nothing left to open. So everybody came for mine."
+  },
+  {
+   "beat": "line",
+   "say": "Open it, Slowpoke. Or I will.",
+   "who": "Dexter"
+  },
+  {
+   "beat": "plant",
+   "say": "But Grandpa Moe wrote a note on my gift box. Wait for Christmas."
+  },
+  {
+   "beat": "alone",
+   "say": "So I guarded that gift box all night."
+  },
+  {
+   "beat": "crisis",
+   "say": "Dexter came back at midnight. I was asleep on top of it."
+  },
+  {
+   "beat": "line",
+   "say": "My back still hurts."
+  },
+  {
+   "beat": "line",
+   "say": "It doesn't even rattle!",
+   "who": "Posy"
+  },
+  {
+   "beat": "line",
+   "say": "That's my sister. She shook it eleven times."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then came Christmas morning. And the whole town woke up to nothing."
+  },
+  {
+   "beat": "crisis",
+   "say": "No presents. No surprises. Even Dexter cried."
+  },
+  {
+   "beat": "crisis",
+   "say": "Then I looked outside. Three hundred people were standing in my yard."
+  },
+  {
+   "beat": "line",
+   "say": "All staring at my gift box."
+  },
+  {
+   "beat": "turn",
+   "say": "So I let Dexter open it."
+  },
+  {
+   "beat": "silence",
+   "say": "Nobody made a sound."
+  },
+  {
+   "beat": "line",
+   "say": "It's empty!",
+   "who": "Dexter"
+  },
+  {
+   "beat": "reveal",
+   "say": "Not empty. There was one more note. It said, now look around."
+  },
+  {
+   "beat": "reveal",
+   "say": "The whole town was together. For the first time all year!"
+  },
+  {
+   "beat": "win",
+   "say": "Grandpa Moe turned on the music, and everybody danced in the snow!"
+  },
+  {
+   "beat": "twist",
+   "say": "Best empty box I ever got. Next year, I'm guarding two."
+  }
+ ]
+}
