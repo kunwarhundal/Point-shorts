@@ -21,3 +21,6 @@ Every task reads this first. It overrides older notes.
 
 ## Weekly check
 Compare Shorts made from 2026-12-22 on with the older ones: views, engaged views / views, average viewed, and the 5s -> 10s drop. Keep what improved, drop what did not. Judge a Short only once it is at least 3 days old.
+
+## Log
+- 2026-12-22: story #041 used the new opening but ran 76 s (old length rule was still active). From 2026-12-23 stories must be 35-50 s. #040 was trimmed from 29.0 to 23.2 s: it had 2 s of empty screen at the start and a 5 s end card.

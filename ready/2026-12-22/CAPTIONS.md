@@ -9,10 +9,10 @@
 - Instagram caption: 600 marbles, 10 rows of pegs… will they draw a bell curve? Pick a bin 1–11 — did yours win? #physics #satisfying #oddlysatisfying #galtonboard #reels
 
 ## 2. The Whole Theater Went INSANE When Pip Finally Landed It 🐧 #shorts
-- Video: https://www.youtube.com/shorts/nD3n7LcBVF0 · goes public 8:00 PM ET · 29.0s · category 24
+- Video: https://www.youtube.com/shorts/Cux6NIJwD6E · goes public 8:00 PM ET · 23.2s · category 24
 - Trend: "Theater going insane" template (Virlo: 117 creators, +11,600%) reimagined as an original animation, and our best-retention format (#012 crowd build, 87%). A packed cinema watches Pip the penguin ski-jump at a tiny ice floe: attempt 1 SPLASH (crowd groans), attempt 2 BONK (laughs), attempt 3 slow-mo triple spin, sticks it → theater erupts (popcorn, confetti, 10/10 cards).
 - Description: Attempt 1: splash. Attempt 2: bonk. Attempt 3… the whole theater lost it. Rate Pip's landing 1–10 in the comments 👇 #theatergoinginsane #penguin #animation #satisfying #funny #shorts
 - Tags: theater going insane, crowd goes wild, penguin, ski jump, animation, perfect landing, satisfying, funny animation, cartoon
-- File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-22/4-theater-went-insane.mp4 · generators/theater_penguin.py
+- File: https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-22/4-theater-went-insane-v2.mp4 · generators/theater_penguin.py
 - Instagram caption: The whole theater went INSANE when Pip finally landed it 🐧 Rate the landing 1–10! #theatergoinginsane #penguin #animation #funny #reels
 
