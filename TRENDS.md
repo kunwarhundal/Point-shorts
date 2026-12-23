@@ -177,3 +177,8 @@ Channel: 32 subscribers; analytics through Dec 20 (90-day 29,841 views / 13,319 
 - Used today: Physics #8 glass break (split/escalation, no direct external trend; channel data-driven).
 - Coming: Dec 24 Christmas Eve, Dec 25 (drop Christmas ideas after), Dec 27 Make Cut-out Snowflakes Day, Dec 28 National Short Film Day + Card Playing Day, Dec 29 Tick Tock Day (clock/countdown physics idea), Dec 31 New Year's Eve + Leap Second Day (countdown-to-midnight physics, confetti payoff), year-recap formats.
 Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2026/, nationaldaycalendar.com/december/days?week=5
+
+## 2026-12-23 (story task)
+- Searches (viral short-story formats, kid/teen talk this week, Dec 23 seasonal): results mostly year-end recaps (YPulse "top 10 viral moments of 2026", BuzzFeed TikTok trends of 2026, Gen Alpha slang roundups) and Christmas Eve tradition guides. Nothing new and specific for this week beyond the holiday itself.
+- Picked a premise every kid knows from real life the last school days before break: Secret Santa / gift exchange at school, and pulling the one name you didn't want. Two days before Christmas, still in season; drop Christmas premises after Dec 25.
+- Format note: story structure guides keep pushing "conflict in the first line, payoff mirrors the setup" — used a mirrored twist (both kids planned the same mean gift).

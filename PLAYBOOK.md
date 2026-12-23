@@ -24,3 +24,4 @@ Compare Shorts made from 2026-12-22 on with the older ones: views, engaged views
 
 ## Log
 - 2026-12-22: story #041 used the new opening but ran 76 s (old length rule was still active). From 2026-12-23 stories must be 35-50 s. #040 was trimmed from 29.0 to 23.2 s: it had 2 s of empty screen at the start and a 5 s end card.
+- 2026-12-23: story #043 is the first in the 35-50 s format (43.3 s, 152 words, 21 lines, no town-rule opener). Judge its 5 s -> 10 s hold on Dec 26+ against #041 and older stories.
