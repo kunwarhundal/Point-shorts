@@ -169,3 +169,11 @@ Sources: virlo.ai/trends, virlo.ai/trending/2026-12-19, socialpilot.co/blog/tikt
 - YouTube Shorts (Anijam, Dec): "He Wanna Pay Full Price" lip-sync, "GTA 6 in real life", "glue of the friend group" POV skit.
 - Seasonal: Christmas hauls / advent-calendar "little treats" content everywhere; "while y'all are opening presents" meme format; 3 days to Christmas → opening-presents-early angle is the most relatable premise this week.
 - Used today: story #041 "3 Days Before Christmas, My Town Opened Every Present… But Not Me" (mystery, empty gift box, together-ending), written to the new PLAYBOOK spirit (problem in line 1, one town example) while passing the tool gate (~70 s).
+
+## 2026-12-23 (daily Shorts run, ~7:30 AM ET)
+Channel: 32 subscribers; analytics through Dec 20 (90-day 29,841 views / 13,319 engaged). No ≥3×-median winner yet (median engaged 447). Physics retention drops hardest at 5-8 s; saw-split's payoff held 45% to the end.
+- Virlo (December, TikTok): Rising — Piggyback Flip (1,535 creators), Shoulder Carry Mirror Selfie (1,155), Boom Clap Confetti Pop (979, NYE fit); Peaking — My Moon My Man montage (4,187, biggest), "In this town everybody goes out partying except me" (1,604), Wearing vs Styling (1,056). Animation-friendly names listed: Drill 'Em Down animation meme, Ding Ding Ding candy match-3, 0-100% loading transformation, Wizard Cat typing, First to React Loses challenge, Word Ladder challenge. Christmas: "Report to the North Pole for Work" (fits Boss vs New Guy finale Dec 24).
+- Shorts guidance (Mean CEO, Dec): series/storytelling and "public tests" formats; nothing physics-specific.
+- Used today: Physics #8 glass break (split/escalation, no direct external trend; channel data-driven).
+- Coming: Dec 24 Christmas Eve, Dec 25 (drop Christmas ideas after), Dec 27 Make Cut-out Snowflakes Day, Dec 28 National Short Film Day + Card Playing Day, Dec 29 Tick Tock Day (clock/countdown physics idea), Dec 31 New Year's Eve + Leap Second Day (countdown-to-midnight physics, confetti payoff), year-recap formats.
+Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2026/, nationaldaycalendar.com/december/days?week=5
