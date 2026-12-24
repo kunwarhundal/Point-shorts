@@ -182,3 +182,12 @@ Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2
 - Searches (viral short-story formats, kid/teen talk this week, Dec 23 seasonal): results mostly year-end recaps (YPulse "top 10 viral moments of 2026", BuzzFeed TikTok trends of 2026, Gen Alpha slang roundups) and Christmas Eve tradition guides. Nothing new and specific for this week beyond the holiday itself.
 - Picked a premise every kid knows from real life the last school days before break: Secret Santa / gift exchange at school, and pulling the one name you didn't want. Two days before Christmas, still in season; drop Christmas premises after Dec 25.
 - Format note: story structure guides keep pushing "conflict in the first line, payoff mirrors the setup" — used a mirrored twist (both kids planned the same mean gift).
+
+## 2026-12-24 (daily Shorts run, ~7:30 AM ET)
+Channel: 33 subscribers; analytics through Dec 21 (90-day 32,764 views / 14,846 engaged). No ≥3×-median winner.
+- Virlo (Dec 24): peaking — My Moon My Man montage (4,235 creators), "In this town everybody goes out partying except me" (1,609), "While they're out partying btw" (1,448), nostalgic "The Night We Met" POV (1,326); rising — Piggyback flip (1,545), Wearing vs Styling (1,082), Boom Clap confetti pop (1,028, NYE fit), Shoulder carry mirror selfie (1,157). Holiday names: "Report to the North Pole for Work", "How Christmas Dances Will Look This Year", "2026 Travel Wrapped". Animation-friendly titles: Drill 'Em Down animation meme, 30 Day Glow Up animation, Wizard Cat typing.
+- Media.io: "Steal Santa's gift" chase prank (small figure drags Santa's sack through snow; or Santa sneaks off with the tree on fake security cam) spread on TikTok/Reels late 2026 — AI-template promo page, no counts.
+- Mean CEO (Shorts, updated Dec 23): top worldwide Shorts are challenge/test formats ("Guess The Flag" 231M); warns against faceless content "with no original thought" — matches YPP inauthentic-content risk.
+- Used today: Boss vs New Guy Day 4 finale (promised) with a Christmas-Eve midnight deadline + crowd third-try eruption.
+- From Dec 26: drop Christmas. Ideas: Boom Clap confetti / New Year countdown physics (Dec 31), Tick Tock Day clock physics (Dec 29), year-recap "Poińt's 2026 in 20 seconds", Make Cut-out Snowflakes Day (Dec 27).
+Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2026/, media.io/ai/explore/zone/funny-steal-santa-gift-trend
