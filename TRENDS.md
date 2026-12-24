@@ -191,3 +191,9 @@ Channel: 33 subscribers; analytics through Dec 21 (90-day 32,764 views / 14,846 
 - Used today: Boss vs New Guy Day 4 finale (promised) with a Christmas-Eve midnight deadline + crowd third-try eruption.
 - From Dec 26: drop Christmas. Ideas: Boom Clap confetti / New Year countdown physics (Dec 31), Tick Tock Day clock physics (Dec 29), year-recap "Poińt's 2026 in 20 seconds", Make Cut-out Snowflakes Day (Dec 27).
 Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2026/, media.io/ai/explore/zone/funny-steal-santa-gift-trend
+
+## 2026-12-24 (story task, ~1:20 PM ET)
+- Searches (Christmas Eve TikTok trends, viral animated story formats, snow-day/winter-break kid topics): year-end recap lists (BuzzFeed "TikTok trends that defined 2026"), TikTok's holiday guide, generic "story structure" blogs; nothing new and specific this week beyond what the morning run logged (Virlo: "In this town everybody goes out partying except me" still peaking, "How Christmas Dances Will Look This Year").
+- Picked a premise every kid knows from real life that also works after Dec 25: your snowman keeps getting wrecked and you blame the neighbor. Night-stakeout on Christmas Eve (security-cam look), footprint clue from grandpa's saying, twist: the hero sleepwalks.
+- Used: story #045 "Somebody Kept Wrecking My Snowman" (mystery, 35-50 s format, no town-rule opener).
+Sources: newsroom.tiktok.com (holidays 2026 guide), buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, virlo.ai/trends/how-christmas-dances-will-look-this-year
