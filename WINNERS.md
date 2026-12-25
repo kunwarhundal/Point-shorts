@@ -32,3 +32,4 @@ Rule: a Short is a winner when its engaged views are ≥3× the channel median (
 
 ## Viewer requests
 - "Huss huss huss but dancing" (#013) — used the "locked in" meme in #019's Lock-In Test series name.
+| 2026-12-25 (story task) | Retention check #041 opened-presents (8pse3oE9ddg, 76 s, 3 days old; only 27 views in analytics, so noisy): 112% at 0 s, 106% at 4 s, 82% at 8 s, 65% at 12 s (lost ~30% between 5 and 10 s), 29% from 19 s to the end. #036 cookies (2MWI0HSdjog, 43 views) too few views to read. | 27 | 17 | 37.3% | 0 | Analytics still only through Dec 22. Subscribers 34. No breakout to sequel. Today's story #048 (chess, grind shape, 46.7 s). |

@@ -13,3 +13,4 @@ date ET | title | file link | Instagram media id
 2026-12-22 | 3 Days Before Christmas, My Town Opened Every Present… But Not Me 🎁 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-22/story-opened-presents-early.mp4 | 18099113939180117
 2026-12-23 | I Pulled My Bully's Name for Secret Santa… 🧦 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-23/story-secret-santa-same-sock.mp4 | 17928201330221871
 2026-12-24 | Someone Wrecked My Snowman Every Night… So I Set a Trap ⛄ | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-24/story-snowman-sleepwalk.mp4 | 17979590709191772
+2026-12-25 | My Brother Was 47-0 Against Me at Chess… Until Grandpa Told Me This | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-25/story-brother-never-lost-chess.mp4 | 18143165005734958

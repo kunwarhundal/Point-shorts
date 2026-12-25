@@ -1,0 +1,37 @@
+{
+ "title": "My Brother Has Never Lost at Chess",
+ "shape": "grind",
+ "rule": "My big brother Dex has never lost a game of chess.",
+ "town_does": "games",
+ "hero": { "name": "Milo", "gender": "boy", "thing": "chess", "nickname": "Pawn Boy" },
+ "cast": [
+  { "name": "Dex", "role": "brother" },
+  { "name": "Grandpa Otto", "role": "grandpa" }
+ ],
+ "event": "the New Year's family tournament",
+ "habit": "watching his hands, not the board",
+ "callback": "tapping",
+ "lines": [
+  { "beat": "hook", "say": "My big brother Dex has never lost a game of chess. Ever." },
+  { "beat": "line", "say": "Forty-seven games against me. Forty-seven losses." },
+  { "beat": "nickname", "say": "This morning he laughed right in my face." },
+  { "beat": "line", "who": "Dex", "say": "See you at the tournament, Pawn Boy!" },
+  { "beat": "event", "say": "The New Year's family tournament. Winner gets the gold trophy." },
+  { "beat": "line", "say": "Dex already wrote his name on it." },
+  { "beat": "plant", "say": "So I ran to Grandpa Otto." },
+  { "beat": "catch", "who": "Grandpa Otto", "say": "Don't watch the board. Watch his hands." },
+  { "beat": "montage", "say": "Five nights. Twenty games a night with Grandpa." },
+  { "beat": "habit", "say": "I stopped looking at the pieces. Only his fingers." },
+  { "beat": "event", "say": "Then New Year's Eve. Thirty people watching." },
+  { "beat": "laugh", "say": "Dex took my queen in six moves. Everyone laughed." },
+  { "beat": "crisis", "say": "I was losing. Badly." },
+  { "beat": "turn", "say": "Then I saw it. Before every trap, Dex tapped the table." },
+  { "beat": "turn", "say": "Every single time." },
+  { "beat": "win", "say": "So every time he tapped, I dodged. Ten moves later? Checkmate!" },
+  { "beat": "silence", "say": "Nobody made a sound." },
+  { "beat": "line", "who": "Dex", "say": "How did you do that?" },
+  { "beat": "line", "who": "Grandpa Otto", "say": "He watched your hands, kiddo." },
+  { "beat": "twist", "say": "Then I looked down. My own finger was tapping." },
+  { "beat": "twist", "say": "Rematch tomorrow. I'm wearing mittens." }
+ ]
+}

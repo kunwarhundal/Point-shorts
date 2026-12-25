@@ -206,3 +206,9 @@ Channel: 33 subscribers; analytics through Dec 22 (90-day 33,671 views / 15,123 
 - Used today: billiard "which ball survives" elimination (pick-one physics), Christmas-night wrapping-paper cleanup character comedy (last Christmas idea; drop Christmas from Dec 26).
 - Next: "What's your wish for 2027?" (character asks), Boom Clap confetti / New Year countdown physics (Dec 31), Make Cut-out Snowflakes Day (Dec 27), Tick Tock Day clock physics (Dec 29), year-recap.
 Sources: virlo.ai/trends/2026-12, virlo.ai/trending-on-tiktok-this-week/2026-12-14, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, blog.mean.ceo/youtube-shorts-trends-december-2026/
+
+## 2026-12-25 (story task, ~1:20 PM ET)
+- Searches (viral TikTok trends this week, animated storytime formats, week-after-Christmas kid topics): again mostly 2026 year-in-review lists (BuzzFeed), Virlo month page (already logged this morning) and "winter break boredom" parenting guides (board games, family game nights). Nothing new and specific for this week.
+- Picked a premise every kid knows and that lives past Christmas: losing to your big brother at a game, every single time; New Year's Eve family game night as the big event (not a Christmas premise).
+- Used: story #048 "My brother has never lost at chess" (grind shape compressed to 46 s: problem in line 1, brother mocks at ~6 s, grandpa's "watch his hands" saying, tell = tapping the table; twist: the hero taps too → mittens).
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break
