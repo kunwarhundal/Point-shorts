@@ -197,3 +197,12 @@ Sources: virlo.ai/trends/2026-12, blog.mean.ceo/youtube-shorts-trends-december-2
 - Picked a premise every kid knows from real life that also works after Dec 25: your snowman keeps getting wrecked and you blame the neighbor. Night-stakeout on Christmas Eve (security-cam look), footprint clue from grandpa's saying, twist: the hero sleepwalks.
 - Used: story #045 "Somebody Kept Wrecking My Snowman" (mystery, 35-50 s format, no town-rule opener).
 Sources: newsroom.tiktok.com (holidays 2026 guide), buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, virlo.ai/trends/how-christmas-dances-will-look-this-year
+
+## 2026-12-25 (daily Shorts run, ~7:15 AM ET)
+Channel: 33 subscribers; analytics through Dec 22 (90-day 33,671 views / 15,123 engaged). Dec 22 = 907 views, the lowest day so far.
+- Virlo (Dec, month view): rising — "In this town everybody goes out partying except me" (1,622 creators), Boom Clap confetti pop (1,068, NYE fit), Shoulder carry mirror selfie (1,162); peaking — Piggyback flip (1,549), Wearing vs Styling (1,100), "The Night We Met" nostalgic POV (1,325). New/seasonal names: "What's your wish for 2027?", "Harry I think it's Christmas Eve". Animation-friendly: Drill 'em down animation meme, 30 day glow up animation.
+- Virlo week of Dec 14: Unicorn toothpaste glow effect +435% (rising), "In this town everybody's easy except me and my bros" (new); Doomsday interview meme and the eye-acting challenge now fading.
+- Searches for this week mostly return 2026 year-in-review lists (BuzzFeed TikTok trends of 2026); no new animated/physics format named.
+- Used today: billiard "which ball survives" elimination (pick-one physics), Christmas-night wrapping-paper cleanup character comedy (last Christmas idea; drop Christmas from Dec 26).
+- Next: "What's your wish for 2027?" (character asks), Boom Clap confetti / New Year countdown physics (Dec 31), Make Cut-out Snowflakes Day (Dec 27), Tick Tock Day clock physics (Dec 29), year-recap.
+Sources: virlo.ai/trends/2026-12, virlo.ai/trending-on-tiktok-this-week/2026-12-14, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, blog.mean.ceo/youtube-shorts-trends-december-2026/

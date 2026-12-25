@@ -13,3 +13,4 @@ Targets: first milestone 500 subs + 3M Shorts views (90 days); full YPP 1,000 su
 | 2026-12-22 | 32 | 23,594 (10,721 engaged; data through Dec 19) | 6.4% / 0.79% | 3.2% / 0.24% | 4 Shorts scheduled today (#037-#040); 40 Shorts total |
 | 2026-12-23 | 32 | 29,841 (13,319 engaged; data through Dec 20) | 6.4% / 0.99% | 3.2% / 0.30% | 2 Shorts today (#042 physics 12 PM, #038 Boss Day 3 8 PM); 42 Shorts total |
 | 2026-12-24 | 33 | 32,764 (14,846 engaged; data through Dec 21) | 6.6% / 1.09% | 3.3% / 0.33% | 2 Shorts today (#039 Read the Eyes #2 12 PM, #044 Boss vs New Guy finale 8 PM); 44 Shorts total |
+| 2026-12-25 | 33 | 33,671 (15,123 engaged; data through Dec 22) | 6.6% / 1.12% | 3.3% / 0.34% | Dec 22 only 907 views (lowest day yet; Shorts from Dec 21-22 stuck at 85-274 views). 2 Shorts today (#046 physics 12 PM, #047 robot vs wrapping paper 8 PM); 47 Shorts total |
