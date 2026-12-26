@@ -212,3 +212,11 @@ Sources: virlo.ai/trends/2026-12, virlo.ai/trending-on-tiktok-this-week/2026-12-
 - Picked a premise every kid knows and that lives past Christmas: losing to your big brother at a game, every single time; New Year's Eve family game night as the big event (not a Christmas premise).
 - Used: story #048 "My brother has never lost at chess" (grind shape compressed to 46 s: problem in line 1, brother mocks at ~6 s, grandpa's "watch his hands" saying, tell = tapping the table; twist: the hero taps too → mittens).
 Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break
+
+## 2026-12-26 (daily Shorts run, ~7:30 AM ET)
+Channel: 35 subscribers; analytics through Dec 23 (90-day 35,934 views / 16,160 engaged). No ≥3×-median winner.
+- Virlo (page updated Dec 26): rising — Piggyback flip (1,557 creators), Boom Clap confetti pop (1,111, NYE fit), Shoulder carry mirror selfie (1,169); peaking — "In this town everybody goes out partying except me" (1,620), Wearing vs Styling (1,127); fading — My Moon My Man montage, "Losing our baby faces together". New Year names: "What's Your Wish for 2027?". Animation-friendly: Drill 'Em Down animation meme, 30 Day Glow Up animation, Wizard Cat typing, "Reaching out to touch a stranger cat".
+- Searches this week still return 2026 year-in-review lists (BuzzFeed, YouTube/Google 2026 trend reports); nerdbot (Sep 2026) on why marble runs / falling balls keep getting watched. No new physics format named.
+- Used today: "every escape = 2 balls" race against closing box flaps (Boxing Day box nod), and cat-picks-the-box-over-the-gift third-try comedy with a pet crowd.
+- Next: Make Cut-out Snowflakes Day (Dec 27), Short Film Day + Card Playing Day (Dec 28), Tick Tock Day clock physics (Dec 29), Boom Clap confetti / New Year countdown physics (Dec 31), "What's your wish for 2027?" character ask.
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, blog.mean.ceo/youtube-shorts-trends-december-2026/, nerdbot.com/2026/09/08/why-the-internet-cannot-stop-watching-marble-runs-and-falling-balls/
