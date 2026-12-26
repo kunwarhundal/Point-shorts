@@ -220,3 +220,9 @@ Channel: 35 subscribers; analytics through Dec 23 (90-day 35,934 views / 16,160 
 - Used today: "every escape = 2 balls" race against closing box flaps (Boxing Day box nod), and cat-picks-the-box-over-the-gift third-try comedy with a pet crowd.
 - Next: Make Cut-out Snowflakes Day (Dec 27), Short Film Day + Card Playing Day (Dec 28), Tick Tock Day clock physics (Dec 29), Boom Clap confetti / New Year countdown physics (Dec 31), "What's your wish for 2027?" character ask.
 Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, blog.mean.ceo/youtube-shorts-trends-december-2026/, nerdbot.com/2026/09/08/why-the-internet-cannot-stop-watching-marble-runs-and-falling-balls/
+
+## 2026-12-26 (story task, ~1:15 PM ET)
+- Searches (viral TikTok trends this week, kids' winter-break topics, animated storytime formats): year-in-review lists again (BuzzFeed 2026, Virlo month page already logged this morning), winter-break screen-light activity guides (Outschool, NBC 'winter break survival'). Nothing new and specific.
+- Picked a premise every kid knows from the week after Christmas: the Wi-Fi goes down at home and everyone blames the one kid who doesn't game. Not a Christmas premise; screen time vs going outside is the week's parent topic.
+- Used: story #051 (mystery/whodunit, grandma secretly unplugged it on her birthday; last line bends the first: 'This time, it really was me').
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, outschool.com/articles/winter-break-activities-for-kids, nbcnewyork.com/news/national-international/winter-break-survival-creative-activities-kids-at-home/6588444/

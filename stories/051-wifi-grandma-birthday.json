@@ -1,0 +1,62 @@
+{
+ "title": "The Wi-Fi Died and Everyone Blamed Me",
+ "shape": "mystery",
+ "rule": "The Wi-Fi died, and my whole family blamed me.",
+ "town_does": "games",
+ "hero": { "name": "Lulu", "gender": "girl", "thing": "jump rope", "nickname": "Jump Rope" },
+ "cast": [
+  { "name": "Jonah", "role": "brother" },
+  { "name": "Grandma Bea", "role": "grandma" },
+  { "name": "Dad", "role": "dad" }
+ ],
+ "habit": "humming",
+ "callback": "basket",
+ "pieces": [
+  { "name": "router", "use": "big", "size": 2.6, "parts": [
+   { "id": "box", "shape": "box", "size": [2.6, 0.7, 1.6], "color": "#22252e", "at": [0, 0.5, 0] },
+   { "shape": "box", "size": [2.7, 0.12, 1.7], "color": "#3a3f4d", "at": [0, -0.38, 0], "parent": "box" },
+   { "shape": "cylinder", "size": [0.16, 1.9, 0.16], "color": "#22252e", "at": [-1.0, 1.25, -0.6], "turn": [0, 0, 12], "parent": "box" },
+   { "shape": "cylinder", "size": [0.16, 1.9, 0.16], "color": "#22252e", "at": [1.0, 1.25, -0.6], "turn": [0, 0, -12], "parent": "box" },
+   { "shape": "ball", "size": [0.2, 0.2, 0.2], "color": "#ff3b3b", "at": [-0.8, 0.1, 0.82], "parent": "box", "motion": "pulse" },
+   { "shape": "ball", "size": [0.2, 0.2, 0.2], "color": "#ff3b3b", "at": [-0.4, 0.1, 0.82], "parent": "box", "motion": "pulse" },
+   { "shape": "ball", "size": [0.2, 0.2, 0.2], "color": "#ff3b3b", "at": [0.0, 0.1, 0.82], "parent": "box", "motion": "pulse" },
+   { "shape": "ball", "size": [0.2, 0.2, 0.2], "color": "#ff3b3b", "at": [0.4, 0.1, 0.82], "parent": "box", "motion": "pulse" },
+   { "shape": "box", "size": [0.9, 0.12, 0.05], "color": "#6fd3ff", "at": [0.75, 0.1, 0.82], "parent": "box" }
+  ]},
+  { "name": "basket", "use": "big", "size": 2.8, "parts": [
+   { "id": "pot", "shape": "cylinder", "size": [2.6, 1.6, 2.6], "color": "#c08a4a", "at": [0, 0.8, 0] },
+   { "shape": "ring", "size": [2.7, 0.25, 2.7], "color": "#8a5a2b", "at": [0, 0.8, 0], "turn": [90, 0, 0], "parent": "pot" },
+   { "shape": "ring", "size": [2.7, 0.25, 2.7], "color": "#8a5a2b", "at": [0, 0.1, 0], "turn": [90, 0, 0], "parent": "pot" },
+   { "shape": "ball", "size": [0.9, 0.9, 0.9], "color": "#9b5de5", "at": [-0.5, 0.95, 0.2], "parent": "pot" },
+   { "shape": "ball", "size": [0.8, 0.8, 0.8], "color": "#2ec4b6", "at": [0.55, 0.9, -0.3], "parent": "pot" },
+   { "shape": "cylinder", "size": [0.08, 1.8, 0.08], "color": "#d9d9d9", "at": [0.1, 1.4, 0.1], "turn": [0, 0, 25], "parent": "pot" },
+   { "shape": "cylinder", "size": [0.08, 1.8, 0.08], "color": "#d9d9d9", "at": [0.2, 1.4, 0.0], "turn": [0, 0, -20], "parent": "pot" },
+   { "id": "cable", "shape": "ring", "size": [1.2, 0.15, 1.2], "color": "#f5f5f5", "at": [0, 1.0, 0.9], "turn": [80, 0, 0], "parent": "pot" },
+   { "shape": "cone", "size": [0.6, 0.6, 0.3], "color": "#ff5fa2", "at": [-0.4, 0.5, 0.15], "turn": [0, 0, 90], "parent": "cable", "motion": "bob" },
+   { "shape": "cone", "size": [0.6, 0.6, 0.3], "color": "#ff5fa2", "at": [0.4, 0.5, 0.15], "turn": [0, 0, -90], "parent": "cable", "motion": "bob" },
+   { "shape": "ball", "size": [0.3, 0.3, 0.3], "color": "#ff2d87", "at": [0, 0.5, 0.2], "parent": "cable" }
+  ]}
+ ],
+ "lines": [
+  { "beat": "hook", "say": "The Wi-Fi died. And my whole family blamed me." },
+  { "beat": "line", "say": "Dad lost his game. My brother lost a ninety-day streak." },
+  { "beat": "line", "who": "Jonah", "say": "It was Lulu! She hates video games!" },
+  { "beat": "nickname", "say": "Jonah calls me Jump Rope. It's all I do." },
+  { "beat": "line", "who": "Dad", "say": "No jump rope until the Wi-Fi is back." },
+  { "beat": "plant", "say": "Only Grandma Bea wasn't mad. She just kept humming." },
+  { "beat": "plant", "say": "It was her birthday. Nobody had looked up all day." },
+  { "beat": "line", "say": "So I checked the router. Every light was red." },
+  { "beat": "line", "say": "The power cord was fine. But the Wi-Fi cable was gone." },
+  { "beat": "crisis", "say": "One hour. Jonah lay on the floor, staring at the ceiling." },
+  { "beat": "crisis", "say": "Two hours. Dad read a real book. With paper." },
+  { "beat": "crisis", "say": "Three hours. They followed me outside, bored out of their minds." },
+  { "beat": "line", "who": "Jonah", "say": "Fine. Show me the rope thing." },
+  { "beat": "win", "say": "Ten minutes later, Dad did fifty jumps in the snow!" },
+  { "beat": "win", "say": "Jonah did a hundred. And he was laughing." },
+  { "beat": "reveal", "say": "Then I saw Grandma's knitting basket." },
+  { "beat": "reveal", "say": "Inside? The Wi-Fi cable. Tied in a pink bow." },
+  { "beat": "line", "who": "Grandma Bea", "say": "Best birthday present ever, sweetie." },
+  { "beat": "twist", "say": "She handed me the cable and winked." },
+  { "beat": "twist", "say": "I hid it again. This time, it really was me." }
+ ]
+}
