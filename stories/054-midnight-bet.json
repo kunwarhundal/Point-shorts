@@ -1,0 +1,367 @@
+{
+ "title": "My Sister Bet I Couldn't Stay Up Till Midnight",
+ "shape": "backfire",
+ "rule": "My sister bet me her whole allowance I'd fall asleep before midnight.",
+ "town_does": "sleep",
+ "hero": {
+  "name": "Rafi",
+  "gender": "boy",
+  "thing": "reading",
+  "nickname": "Pillow"
+ },
+ "cast": [
+  {
+   "name": "Tess",
+   "role": "sister"
+  },
+  {
+   "name": "Grandpa Sol",
+   "role": "grandpa"
+  },
+  {
+   "name": "Dad",
+   "role": "dad"
+  }
+ ],
+ "habit": "pocket watch",
+ "callback": "watch",
+ "pieces": [
+  {
+   "name": "clock",
+   "use": "big",
+   "size": 3.2,
+   "parts": [
+    {
+     "id": "face",
+     "shape": "cylinder",
+     "size": [
+      3.0,
+      0.4,
+      3.0
+     ],
+     "color": "#f4efe3",
+     "at": [
+      0,
+      1.8,
+      0
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "ring",
+     "size": [
+      3.2,
+      0.3,
+      3.2
+     ],
+     "color": "#b8862b",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.16,
+      0.25,
+      1.1
+     ],
+     "color": "#1d1d24",
+     "at": [
+      -0.06,
+      -0.25,
+      -0.5
+     ],
+     "turn": [
+      0,
+      5,
+      0
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.12,
+      0.25,
+      1.4
+     ],
+     "color": "#1d1d24",
+     "at": [
+      0.02,
+      -0.25,
+      -0.65
+     ],
+     "turn": [
+      0,
+      -3,
+      0
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "ball",
+     "size": [
+      0.22,
+      0.22,
+      0.22
+     ],
+     "color": "#d62839",
+     "at": [
+      0,
+      -0.28,
+      0
+     ],
+     "parent": "face",
+     "motion": "pulse"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.18,
+      0.1,
+      0.35
+     ],
+     "color": "#1d1d24",
+     "at": [
+      0,
+      -0.22,
+      -1.2
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.18,
+      0.1,
+      0.35
+     ],
+     "color": "#1d1d24",
+     "at": [
+      0,
+      -0.22,
+      1.2
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.35,
+      0.1,
+      0.18
+     ],
+     "color": "#1d1d24",
+     "at": [
+      1.2,
+      -0.22,
+      0
+     ],
+     "parent": "face"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.35,
+      0.1,
+      0.18
+     ],
+     "color": "#1d1d24",
+     "at": [
+      -1.2,
+      -0.22,
+      0
+     ],
+     "parent": "face"
+    }
+   ]
+  },
+  {
+   "name": "watch",
+   "use": "prop",
+   "size": 1.0,
+   "parts": [
+    {
+     "id": "case",
+     "shape": "cylinder",
+     "size": [
+      0.9,
+      0.2,
+      0.9
+     ],
+     "color": "#d9a62e",
+     "at": [
+      0,
+      0.5,
+      0
+     ],
+     "turn": [
+      90,
+      0,
+      0
+     ]
+    },
+    {
+     "shape": "cylinder",
+     "size": [
+      0.72,
+      0.22,
+      0.72
+     ],
+     "color": "#fbf6ea",
+     "at": [
+      0,
+      -0.01,
+      0
+     ],
+     "parent": "case"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.05,
+      0.25,
+      0.3
+     ],
+     "color": "#222222",
+     "at": [
+      0,
+      -0.03,
+      -0.14
+     ],
+     "parent": "case"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.05,
+      0.25,
+      0.2
+     ],
+     "color": "#222222",
+     "at": [
+      0.06,
+      -0.03,
+      -0.08
+     ],
+     "turn": [
+      0,
+      60,
+      0
+     ],
+     "parent": "case"
+    },
+    {
+     "shape": "ring",
+     "size": [
+      0.3,
+      0.06,
+      0.3
+     ],
+     "color": "#d9a62e",
+     "at": [
+      0,
+      0,
+      -0.55
+     ],
+     "parent": "case",
+     "motion": "spin"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "My sister bet me her whole allowance I'd fall asleep before midnight."
+  },
+  {
+   "beat": "line",
+   "who": "Tess",
+   "say": "Ten bucks says you're snoring by ten, Pillow."
+  },
+  {
+   "beat": "nickname",
+   "say": "They call me Pillow. I fell asleep at my own birthday."
+  },
+  {
+   "beat": "line",
+   "say": "At nine, Tess brought me warm milk. Extra warm."
+  },
+  {
+   "beat": "line",
+   "say": "At ten, she put on a three-hour movie about rocks."
+  },
+  {
+   "beat": "example",
+   "say": "Dad watched it with us."
+  },
+  {
+   "beat": "example",
+   "say": "Dad lasted four minutes."
+  },
+  {
+   "beat": "plant",
+   "say": "Only Grandpa Sol stayed awake, winding his pocket watch."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Sol",
+   "say": "A watch never lies, kiddo."
+  },
+  {
+   "beat": "crisis",
+   "say": "At eleven thirty, my eyes started closing by themselves."
+  },
+  {
+   "beat": "crisis",
+   "say": "So I jumped. I danced. I put snow down my own shirt."
+  },
+  {
+   "beat": "crisis",
+   "say": "The clock said eleven fifty-nine. Tess was yawning harder than me."
+  },
+  {
+   "beat": "win",
+   "say": "Ten! Nine! I yelled the countdown so loud the dog howled!"
+  },
+  {
+   "beat": "win",
+   "say": "Midnight! Confetti! Tess slapped ten dollars in my hand."
+  },
+  {
+   "beat": "reveal",
+   "say": "Then Grandpa held up his pocket watch."
+  },
+  {
+   "beat": "line",
+   "who": "Grandpa Sol",
+   "say": "A watch never lies. It's only eleven."
+  },
+  {
+   "beat": "reveal",
+   "say": "Mom sets every clock an hour early. So we go to bed."
+  },
+  {
+   "beat": "line",
+   "who": "Tess",
+   "say": "Bet's not over, Pillow. Hand it back."
+  },
+  {
+   "beat": "twist",
+   "say": "Real midnight came. I was wide awake."
+  },
+  {
+   "beat": "twist",
+   "say": "Tess? Snoring on the rug. Now she owes me double."
+  }
+ ]
+}

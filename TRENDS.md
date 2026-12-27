@@ -234,3 +234,9 @@ Channel: 36 subscribers; analytics through Dec 24 (90-day 36,451 views / 16,321 
 - Used today: weapon-ball duel with original fighters (SAW +1 tooth / LANCE grows) and Make Cut-out Snowflakes Day as a guess-the-unfold penguin reveal.
 - Next: a duel rematch/tournament only if comments ask (don't promise); Short Film Day + Card Playing Day (Dec 28), Tick Tock Day clock physics (Dec 29), Boom Clap confetti / New Year countdown physics (Dec 31), "What's your wish for 2027?" character ask.
 Sources: knowyourmeme.com/memes/weapon-ball-battles-earclacks, knowyourmeme.com/memes/will-the-ball-escape-ball-bouncing-brainrot, tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/, blog.mean.ceo/youtube-shorts-trends-december-2026/
+
+## 2026-12-27 (story task, ~2:40 PM ET)
+- Searches (viral TikTok trends this week, New Year's resolutions kids/teens 2027, animated storytime plot-twist formats): year-in-review lists again (BuzzFeed 2026, Virlo month page, Mean CEO), resolution guides for kids (fewer screens, better grades). Nothing new and specific.
+- Picked a premise every kid knows from the week before New Year's: trying to stay awake until midnight while a sibling bets you can't. Not a Christmas premise.
+- Used: story #054 (bet shape: sister's sabotage at ~3 s, grandpa's 'A watch never lies' saying, fake-midnight reveal: Mom sets every clock an hour early; last line flips the bet).
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, health.choc.org/new-years-resolutions-for-teens/, clippie.ai/blog/viral-storytelling-formats-short-form-video
