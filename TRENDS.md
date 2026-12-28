@@ -240,3 +240,11 @@ Sources: knowyourmeme.com/memes/weapon-ball-battles-earclacks, knowyourmeme.com/
 - Picked a premise every kid knows from the week before New Year's: trying to stay awake until midnight while a sibling bets you can't. Not a Christmas premise.
 - Used: story #054 (bet shape: sister's sabotage at ~3 s, grandpa's 'A watch never lies' saying, fake-midnight reveal: Mom sets every clock an hour early; last line flips the bet).
 Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, health.choc.org/new-years-resolutions-for-teens/, clippie.ai/blog/viral-storytelling-formats-short-form-video
+
+## 2026-12-28 (daily Shorts run, ~7:45 AM ET)
+Channel: 37 subscribers; analytics through Dec 25 (90-day 39,363 views / 17,502 engaged). Dec 25 = 2,912 views.
+- Searches (viral Shorts this week, New Year's Eve 2027 TikTok trends, national days Dec 29-31): year-in-review pages again (Mean CEO Dec 2026, Tubefilter weekly top 50). New Engen's New Year trend list (Dec 4): 2026 recap montages, accomplishment cakes, Boom Clap confetti pop, NYE at home, vision board nights, resolution carousels, 12 grapes at midnight, NYE transitions (pajamas-to-party glow-up, midnight mood). "365 Buttons" (one button a day for the year; "it only has to make sense to me") is a meme-reaction trend from the start of 2026, no fixed format.
+- Days: Card Playing Day (Dec 28), Tick Tock Day (Dec 29), Bacon Day (Dec 30), New Year's Eve (Dec 31).
+- Used today: grow-every-bounce gum bubble racing a clock (physics) and Card Playing Day robot-vacuum third try.
+- Next: Tick Tock Day clock physics (Dec 29: e.g. balls released on every tick, beat the countdown), 12 grapes at midnight / confetti countdown physics on Dec 31, pajamas-to-party character glow-up transition, Zoomy vs New Year confetti on Jan 1 if #056 holds well.
+Sources: newengen.com/insights/new-years-tiktok-instagram-trends/, aol.com/articles/going-365-buttons-breaking-down-224242546.html, nationaldaycalendar.com/december/days?week=5, blog.mean.ceo/youtube-shorts-trends-december-2026/
