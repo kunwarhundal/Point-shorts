@@ -248,3 +248,9 @@ Channel: 37 subscribers; analytics through Dec 25 (90-day 39,363 views / 17,502 
 - Used today: grow-every-bounce gum bubble racing a clock (physics) and Card Playing Day robot-vacuum third try.
 - Next: Tick Tock Day clock physics (Dec 29: e.g. balls released on every tick, beat the countdown), 12 grapes at midnight / confetti countdown physics on Dec 31, pajamas-to-party character glow-up transition, Zoomy vs New Year confetti on Jan 1 if #056 holds well.
 Sources: newengen.com/insights/new-years-tiktok-instagram-trends/, aol.com/articles/going-365-buttons-breaking-down-224242546.html, nationaldaycalendar.com/december/days?week=5, blog.mean.ceo/youtube-shorts-trends-december-2026/
+
+## 2026-12-28 (story task, ~1:20 PM ET)
+- Searches (viral TikTok trends this week, kids' winter break / New Year 2027, animated storytime plot-twist formats): year-in-review lists again (BuzzFeed 2026, Virlo month page), winter-break activity guides (NBC 'winter break survival', Outschool). Nothing new and specific.
+- Picked a premise every kid knows from the days right after the holidays: being made to write thank-you notes before getting screen time back. Not a Christmas premise.
+- Used: story #057 (shortcut-backfire shape: brother hides every pen, one note copied twelve times, "I use it every day" backfires on the phone calls; reveal: Grandma's unopened gift was a puppy coupon for a real note; last line: brother's four-minute note got him a goldfish).
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, nbcnewyork.com/news/national-international/winter-break-survival-creative-activities-kids-at-home/6588444/, clippie.ai/blog/viral-storytelling-formats-short-form-video

@@ -1,0 +1,54 @@
+{
+ "title": "I Copied One Thank-You Note Twelve Times",
+ "shape": "backfire",
+ "rule": "Mom locked up my tablet until I write twelve thank-you notes.",
+ "town_does": "games",
+ "hero": { "name": "Wren", "gender": "girl", "thing": "study", "nickname": "Slowpoke" },
+ "cast": [
+  { "name": "Arlo", "role": "brother" },
+  { "name": "Grandma Ivy", "role": "grandma" },
+  { "name": "Uncle Ray", "role": "neighbor" },
+  { "name": "Aunt Dina", "role": "shopkeeper" }
+ ],
+ "habit": "purple crayon",
+ "callback": "four minutes",
+ "pieces": [
+  { "name": "box", "use": "big", "size": 1.6, "parts": [
+   { "id": "b", "shape": "box", "size": [1.6, 1.2, 1.6], "color": "#d63a4a", "at": [0, 0.6, 0] },
+   { "shape": "box", "size": [0.3, 1.24, 1.64], "color": "#f2c230", "at": [0, 0, 0], "parent": "b" },
+   { "shape": "box", "size": [1.64, 1.24, 0.3], "color": "#f2c230", "at": [0, 0, 0], "parent": "b" },
+   { "shape": "ring", "size": [0.6, 0.15, 0.6], "color": "#f2c230", "at": [-0.3, 0.8, 0], "turn": [0, 0, 70], "parent": "b" },
+   { "shape": "ring", "size": [0.6, 0.15, 0.6], "color": "#f2c230", "at": [0.3, 0.8, 0], "turn": [0, 0, -70], "parent": "b" },
+   { "shape": "ball", "size": [0.25, 0.25, 0.25], "color": "#f2c230", "at": [0, 0.68, 0], "parent": "b" }
+  ]},
+  { "name": "crayon", "use": "prop", "size": 0.9, "parts": [
+   { "id": "c", "shape": "cylinder", "size": [0.18, 0.7, 0.18], "color": "#8a3fd1", "at": [0, 0.35, 0] },
+   { "shape": "cone", "size": [0.18, 0.22, 0.18], "color": "#8a3fd1", "at": [0, 0.46, 0], "parent": "c" },
+   { "shape": "cylinder", "size": [0.19, 0.3, 0.19], "color": "#f4efe3", "at": [0, -0.05, 0], "parent": "c" }
+  ]}
+ ],
+ "lines": [
+  { "beat": "hook", "say": "Mom locked up my tablet until I write twelve thank-you notes." },
+  { "beat": "line", "say": "Then my brother Arlo hid every pen in the house." },
+  { "beat": "line", "who": "Arlo", "say": "Have fun, Slowpoke. Mine took four minutes." },
+  { "beat": "alone", "say": "All I had left was one purple crayon." },
+  { "beat": "plant", "say": "Grandma Ivy's box was still unopened. Too small to be good." },
+  { "beat": "habit", "say": "So I wrote one perfect note. Then copied it twelve times." },
+  { "beat": "habit", "say": "Dear blank. Thanks for the amazing gift. I use it every day." },
+  { "beat": "line", "say": "Twelve envelopes. Done before lunch." },
+  { "beat": "line", "who": "Mom", "say": "Wow. That was fast." },
+  { "beat": "crisis", "say": "Then the phone started ringing." },
+  { "beat": "crisis", "say": "Uncle Ray cried. He's so glad I wear his socks every day." },
+  { "beat": "crisis", "say": "Aunt Dina gave me soap." },
+  { "beat": "line", "who": "Aunt Dina", "say": "Every day? Finally." },
+  { "beat": "crisis", "say": "Then Grandma Ivy called." },
+  { "beat": "line", "who": "Grandma Ivy", "say": "Every day? You never even opened it." },
+  { "beat": "reveal", "say": "I tore open her box. Inside was one card." },
+  { "beat": "reveal", "say": "Good for one real puppy!" },
+  { "beat": "reveal", "say": "If you write Grandma a real thank-you note." },
+  { "beat": "win", "say": "I wrote her three pages. In purple crayon." },
+  { "beat": "twist", "say": "Arlo got the same card." },
+  { "beat": "twist", "say": "His note took four minutes." },
+  { "beat": "twist", "say": "He got a goldfish." }
+ ]
+}

@@ -16,3 +16,4 @@ date ET | title | file link | Instagram media id
 2026-12-25 | My Brother Was 47-0 Against Me at Chess… Until Grandpa Told Me This | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-25/story-brother-never-lost-chess.mp4 | 18143165005734958
 2026-12-26 | The Wi-Fi Died on Grandma's Birthday… and They Blamed Me 📶 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-26/story-wifi-grandma-birthday.mp4 | 18158467096553762
 2026-12-27 | My Sister Bet I Couldn't Stay Up Till Midnight… Grandpa Knew 🕛 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-27/story-midnight-bet.mp4 | 18136318006963444
+2026-12-28 | I Sent Everyone the SAME Thank-You Note… Then Grandma Called 💌 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-28/story-thank-you-notes.mp4 | 18082854512446152
