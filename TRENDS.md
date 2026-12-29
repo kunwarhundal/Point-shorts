@@ -261,3 +261,9 @@ Channel: 37 subscribers; analytics through Dec 26 (90-day 41,327 views / 18,123 
 - Used today: Tick Tock Day clock physics (light all 60 minutes before midnight) and the 12-grapes-at-midnight tradition as a hamster race with a confetti pop.
 - Next: Dec 31 New Year countdown physics (e.g. confetti cannon fill / 2026 → 2027 digit break), Jan 1 "What's your wish for 2027?" character ask, hydraulic-press style satisfying sim (new physics look), drop Christmas/New Year after Jan 2.
 Sources: virlo.ai/trends/2026-12, virlo.ai/agents/faceless-viral-formats-s4rsf4, newengen.com/insights/new-years-tiktok-instagram-trends/, knowyourmeme.com/memes/will-the-ball-escape-ball-bouncing-brainrot
+
+## 2026-12-29 (story task, ~1:20 PM ET)
+- Searches (viral TikTok trends this week, New Year's Eve 2027 kids/teens resolutions, animated storytime plot-twist formats): year-in-review pages again (Virlo month page, BuzzFeed 2026, Mean CEO), resolution guides for kids and teens (WAFB Dec 27 "5 ways to help children make and keep resolutions", PureWow, Care.com funny kids' resolutions). Nothing new and specific.
+- Picked a premise every kid knows from the week before New Year: the family resolution jar, and a sibling who reads yours out loud. Not a Christmas premise; avoids a third midnight/clock story this week.
+- Used: story #060 (bet shape with a visible deadline: brother mocks at ~4 s, 0-9 behind state, grandpa's "Shoot ugly", underhand comeback; twist: the brother's own resolution was "Do fewer chores").
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, wafb.com/2026/12/27/5-ways-help-children-make-keep-new-years-resolutions/, care.com/c/?p=93297

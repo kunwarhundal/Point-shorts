@@ -1,0 +1,45 @@
+{
+ "title": "My Brother Read My Resolution Out Loud",
+ "shape": "grind",
+ "rule": "My brother Cass took my New Year's resolution from the jar and read it out loud.",
+ "town_does": "tv",
+ "hero": { "name": "Juno", "gender": "girl", "thing": "basketball", "nickname": "Brick" },
+ "cast": [
+  { "name": "Cass", "role": "brother" },
+  { "name": "Grandpa Joe", "role": "grandpa" }
+ ],
+ "event": "the New Year's Day game",
+ "habit": "shooting ugly, underhand",
+ "callback": "chores",
+ "pieces": [
+  { "name": "jar", "use": "prop", "size": 1.1, "parts": [
+   { "id": "j", "shape": "cylinder", "size": [0.7, 0.9, 0.7], "color": "#9fd8e8", "at": [0, 0.45, 0] },
+   { "shape": "cylinder", "size": [0.74, 0.16, 0.74], "color": "#e0a030", "at": [0, 0.52, 0], "parent": "j" },
+   { "shape": "box", "size": [0.3, 0.2, 0.05], "color": "#fff6d8", "at": [-0.1, 0.0, 0.3], "turn": [0, 0, 20], "parent": "j" },
+   { "shape": "box", "size": [0.3, 0.2, 0.05], "color": "#ffd0e0", "at": [0.12, -0.15, 0.3], "turn": [0, 0, -15], "parent": "j" },
+   { "shape": "box", "size": [0.3, 0.2, 0.05], "color": "#d8f0c0", "at": [0.0, 0.2, 0.3], "turn": [0, 0, 5], "parent": "j" }
+  ]}
+ ],
+ "lines": [
+  { "beat": "hook", "say": "My brother Cass took my New Year's resolution from the jar and read it out loud." },
+  { "beat": "line", "who": "Cass", "say": "Beat Cass at basketball? Brick, you've never scored once." },
+  { "beat": "laugh", "say": "The whole family laughed. Even Grandpa Joe." },
+  { "beat": "line", "say": "So I bet him. One game on New Year's Day. First to ten." },
+  { "beat": "line", "who": "Cass", "say": "Loser does the winner's chores. All year." },
+  { "beat": "alone", "say": "Three days. Zero baskets. Like, ever." },
+  { "beat": "plant", "say": "That night, Grandpa Joe found me in the driveway." },
+  { "beat": "line", "who": "Grandpa Joe", "say": "Stop shooting pretty. Shoot ugly." },
+  { "beat": "habit", "say": "So I shot underhand. Granny style. In the snow, all night." },
+  { "beat": "laugh", "say": "Cass laughed at me from the window." },
+  { "beat": "event", "say": "New Year's Day, the whole family came out to watch." },
+  { "beat": "crisis", "say": "Cass went up nine to nothing." },
+  { "beat": "line", "who": "Cass", "say": "One more, Brick. Enjoy the chores." },
+  { "beat": "turn", "say": "So I shot ugly. In." },
+  { "beat": "win", "say": "Again. And again. Nine to nine!" },
+  { "beat": "win", "say": "Last shot. Cass jumped. I shot it underhand, right over him. In!" },
+  { "beat": "silence", "say": "Nobody made a sound. Then Grandpa Joe cheered." },
+  { "beat": "twist", "say": "Then Mom opened the jar and read Cass's resolution." },
+  { "beat": "line", "who": "Mom", "say": "Do fewer chores this year." },
+  { "beat": "twist", "say": "Well. He's doing all of mine." }
+ ]
+}
