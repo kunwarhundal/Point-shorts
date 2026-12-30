@@ -18,3 +18,4 @@ date ET | title | file link | Instagram media id
 2026-12-27 | My Sister Bet I Couldn't Stay Up Till Midnight… Grandpa Knew 🕛 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-27/story-midnight-bet.mp4 | 18136318006963444
 2026-12-28 | I Sent Everyone the SAME Thank-You Note… Then Grandma Called 💌 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-28/story-thank-you-notes.mp4 | 18082854512446152
 2026-12-29 | My Brother Read My New Year's Resolution Out Loud… Big Mistake 🏀 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-29/story-resolution-jar.mp4 | 18109479557370957
+2026-12-30 | My Brother Snitched About My Winter Homework… It Backfired 📚 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-30/story-winter-packet.mp4 | 17988400727908101

@@ -274,3 +274,9 @@ Channel: 38 subscribers; analytics through Dec 27 (90-day 41,980 views / 18,384 
 - Used today: 2026 vs 2027 two-team territory battle racing a midnight clock (physics), Read the Eyes #3 with a New Year's Eve party owl.
 - Next: Dec 31 NYE confetti/countdown physics (different mechanic from #058/#061), Jan 1 "first ball of 2027" or wish-themed character piece, then drop New Year themes after Jan 2. "2026 exit song" trend can't be used (copyrighted music).
 Sources: newengen.com/insights/new-years-tiktok-instagram-trends/, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours, fluxnote.io/guides/viral-physics-youtube-shorts-ideas-2026, nationaldaycalendar.com/december/days?week=5&year=2027
+
+## 2026-12-30 (story task, ~1:30 PM ET)
+- Searches (viral TikTok trends this week, kids' New Year's Eve family ideas, animated storytime plot-twist formats): year-in-review pages again (Virlo month page, BuzzFeed 2026, SocialPilot weekly list), NBC "celebrate New Year's Eve with kids" guides, storytelling-format guides (Clippie, GhostShorts). Nothing new and specific.
+- Picked a premise every school kid knows from the last days of winter break: the untouched winter homework packet due when school restarts. Not Christmas, not another midnight/resolution story (#054, #060 covered those).
+- Used: story #063 (countdown/grind shape: brother snitches in line 1, hides the packet in the freezer, Grandpa's "Ten pages a day", 40 pages in 4 days against sabotage; twist: the hero's packet was due February 1 (Grandpa knew), the brother's is due Monday with zero pages).
+Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, socialpilot.co/blog/tiktok-trends, nbcnewyork.com/holidays/celebrate-new-years-eve-kids/6435639/, clippie.ai/blog/viral-storytelling-formats-short-form-video
