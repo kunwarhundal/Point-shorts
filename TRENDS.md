@@ -267,3 +267,10 @@ Sources: virlo.ai/trends/2026-12, virlo.ai/agents/faceless-viral-formats-s4rsf4,
 - Picked a premise every kid knows from the week before New Year: the family resolution jar, and a sibling who reads yours out loud. Not a Christmas premise; avoids a third midnight/clock story this week.
 - Used: story #060 (bet shape with a visible deadline: brother mocks at ~4 s, 0-9 behind state, grandpa's "Shoot ugly", underhand comeback; twist: the brother's own resolution was "Do fewer chores").
 Sources: virlo.ai/trends/2026-12, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, wafb.com/2026/12/27/5-ways-help-children-make-keep-new-years-resolutions/, care.com/c/?p=93297
+
+## 2026-12-30 (daily Shorts run, ~7:30 AM ET)
+Channel: 38 subscribers; analytics through Dec 27 (90-day 41,980 views / 18,384 engaged). Dec 27 = 653 views.
+- Searches (viral TikTok trends this week / NYE 2026, satisfying physics simulation trends, national days Dec 31-Jan 1): mostly year-in-review pages again (BuzzFeed 2026, New Engen NYE list, Fast Company "2026 exit song"), physics idea lists (fluxnote 35+ physics Shorts ideas, Virlo faceless formats). Days: Bacon Day (Dec 30), New Year's Eve + Champagne Day (Dec 31), New Year's Day (Jan 1).
+- Used today: 2026 vs 2027 two-team territory battle racing a midnight clock (physics), Read the Eyes #3 with a New Year's Eve party owl.
+- Next: Dec 31 NYE confetti/countdown physics (different mechanic from #058/#061), Jan 1 "first ball of 2027" or wish-themed character piece, then drop New Year themes after Jan 2. "2026 exit song" trend can't be used (copyrighted music).
+Sources: newengen.com/insights/new-years-tiktok-instagram-trends/, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours, fluxnote.io/guides/viral-physics-youtube-shorts-ideas-2026, nationaldaycalendar.com/december/days?week=5&year=2027
