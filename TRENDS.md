@@ -287,3 +287,10 @@ Channel: 39 subscribers; analytics through Dec 28 (90-day 43,282 views / 19,006 
 - Used today: marble-race elimination (pick your marble, last past each line is OUT, photo finish) as the physics Short, and New Year's Eve fireworks as a guess-the-shape reveal copying the snowflake #053 structure.
 - Next: drop New Year themes after Jan 2; follow up the marble race only if it holds (a "Marble Race #2" with a different course look), more guess-before-the-reveal characters (best hold on the channel), hydraulic-press style satisfying sim still untried.
 Sources: newengen.com/insights/new-years-tiktok-instagram-trends/, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands, buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026, fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours, knowyourmeme.com/memes/will-the-ball-escape-ball-bouncing-brainrot, nationaldaycalendar.com/january/days?week=1&year=2027
+
+## 2026-12-31 (story task, ~1:30 PM ET)
+Channel: 39 subscribers; analytics still through Dec 28. #057 thank-you notes only 28 views, no retention rows yet.
+- Searches (viral TikTok story trends Jan 2027, what kids talk about end of winter break, New Year's Day polar plunge 2027): trend pages are still year-in-review / "January 2026" roundups, nothing new. Polar bear plunges are confirmed for Jan 1 2027 (Vancouver's Polar Bear Swim returns for 2027, Coney Island, Lake Michigan plunges); National Polar Bear Plunge Day is Jan 1.
+- Used today: story #066, a cousin signs the hero up for the New Year's Day polar plunge (dare/grind shape set in a town-square ice tub, Grandma signed the cousin up too twist). Not a midnight story and not Christmas.
+- Next: after Jan 2 drop New Year themes; back-to-school Monday (Jan 4-5) premises, first big snow day, leftover-candy/regifting stories.
+Sources: vancouver.ca/news-calendar/polar-bear-swim-2027.aspx, nationaldaycalendar.com/celebrations/polar-bear-plunge-day-january-1, timeanddate.com/holidays/fun/polar-bear-plunge-day, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands

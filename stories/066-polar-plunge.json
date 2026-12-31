@@ -1,0 +1,350 @@
+{
+ "title": "My Cousin Signed Me Up for the Polar Plunge",
+ "shape": "grind",
+ "rule": "My cousin Bo signed me up for the New Year's polar plunge. Without asking.",
+ "town_does": "party",
+ "hero": {
+  "name": "Ivy",
+  "gender": "girl",
+  "thing": "running",
+  "nickname": "Toast"
+ },
+ "cast": [
+  {
+   "name": "Bo",
+   "role": "neighbor"
+  },
+  {
+   "name": "Grandma Pearl",
+   "role": "grandma"
+  }
+ ],
+ "event": "the New Year's polar plunge",
+ "habit": "yell louder",
+ "callback": "Toast",
+ "pieces": [
+  {
+   "name": "tub",
+   "use": "big",
+   "size": 1.9,
+   "parts": [
+    {
+     "id": "t",
+     "shape": "box",
+     "size": [
+      5.0,
+      1.0,
+      3.4
+     ],
+     "color": "#8a5a34",
+     "at": [
+      0,
+      0.5,
+      0
+     ]
+    },
+    {
+     "shape": "box",
+     "size": [
+      5.2,
+      0.2,
+      0.25
+     ],
+     "color": "#6b4226",
+     "at": [
+      0,
+      0.3,
+      1.6
+     ],
+     "parent": "t"
+    },
+    {
+     "shape": "box",
+     "size": [
+      5.2,
+      0.2,
+      0.25
+     ],
+     "color": "#6b4226",
+     "at": [
+      0,
+      -0.3,
+      1.6
+     ],
+     "parent": "t"
+    },
+    {
+     "shape": "box",
+     "size": [
+      4.6,
+      0.12,
+      3.0
+     ],
+     "color": "#2f9fe8",
+     "at": [
+      0,
+      0.47,
+      0
+     ],
+     "parent": "t",
+     "motion": "glow"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.7,
+      0.45,
+      0.7
+     ],
+     "color": "#f2fbff",
+     "at": [
+      -1.5,
+      0.55,
+      -0.6
+     ],
+     "turn": [
+      0,
+      20,
+      8
+     ],
+     "parent": "t",
+     "motion": "bob"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.55,
+      0.4,
+      0.55
+     ],
+     "color": "#e6f7ff",
+     "at": [
+      0.3,
+      0.55,
+      0.8
+     ],
+     "turn": [
+      0,
+      -15,
+      -6
+     ],
+     "parent": "t",
+     "motion": "bob"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.8,
+      0.5,
+      0.6
+     ],
+     "color": "#f2fbff",
+     "at": [
+      1.6,
+      0.55,
+      -0.2
+     ],
+     "turn": [
+      0,
+      35,
+      5
+     ],
+     "parent": "t",
+     "motion": "bob"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.45,
+      0.35,
+      0.45
+     ],
+     "color": "#ffffff",
+     "at": [
+      -0.4,
+      0.55,
+      -1.0
+     ],
+     "turn": [
+      0,
+      10,
+      0
+     ],
+     "parent": "t",
+     "motion": "bob"
+    },
+    {
+     "shape": "box",
+     "size": [
+      0.5,
+      0.35,
+      0.5
+     ],
+     "color": "#e6f7ff",
+     "at": [
+      -1.9,
+      0.55,
+      0.9
+     ],
+     "turn": [
+      0,
+      50,
+      0
+     ],
+     "parent": "t",
+     "motion": "bob"
+    },
+    {
+     "shape": "cone",
+     "size": [
+      0.5,
+      0.8,
+      0.5
+     ],
+     "color": "#ffffff",
+     "at": [
+      -2.3,
+      0.8,
+      1.5
+     ],
+     "parent": "t"
+    },
+    {
+     "shape": "cone",
+     "size": [
+      0.5,
+      0.8,
+      0.5
+     ],
+     "color": "#ffffff",
+     "at": [
+      2.3,
+      0.8,
+      1.5
+     ],
+     "parent": "t"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.6,
+      0.45,
+      0.1
+     ],
+     "color": "#e04a3a",
+     "at": [
+      0,
+      0.0,
+      1.75
+     ],
+     "parent": "t"
+    },
+    {
+     "shape": "box",
+     "size": [
+      1.2,
+      0.12,
+      0.12
+     ],
+     "color": "#ffffff",
+     "at": [
+      0,
+      0.0,
+      1.8
+     ],
+     "parent": "t"
+    }
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "beat": "hook",
+   "say": "My cousin Bo signed me up for the New Year's polar plunge. Without asking."
+  },
+  {
+   "beat": "nickname",
+   "who": "Bo",
+   "say": "Toast can't even drink cold milk."
+  },
+  {
+   "beat": "laugh",
+   "say": "The whole family laughed. Even Grandma."
+  },
+  {
+   "beat": "rule",
+   "say": "A giant tub of ice water in the town square. Noon, New Year's Day."
+  },
+  {
+   "beat": "alone",
+   "say": "So I practiced. Snow down my hoodie. I screamed."
+  },
+  {
+   "beat": "line",
+   "say": "Bo filmed it and sent it to everyone."
+  },
+  {
+   "beat": "plant",
+   "say": "Grandma Pearl pulled me aside."
+  },
+  {
+   "beat": "catch",
+   "who": "Grandma Pearl",
+   "say": "Cold is just loud. Yell louder."
+  },
+  {
+   "beat": "montage",
+   "say": "Two days left. Ice cubes in my socks. I yelled louder."
+  },
+  {
+   "beat": "montage",
+   "say": "One day left. Ten minutes barefoot in the snow!"
+  },
+  {
+   "beat": "event",
+   "say": "New Year's Day. Three hundred people. Bo grinning in a towel."
+  },
+  {
+   "beat": "laugh",
+   "who": "Bo",
+   "say": "Go on, Toast. We'll wait."
+  },
+  {
+   "beat": "crisis",
+   "say": "The ice chunks in the tub were the size of my head."
+  },
+  {
+   "beat": "turn",
+   "say": "So I did what Grandma said. I yelled louder."
+  },
+  {
+   "beat": "win",
+   "say": "And I jumped. All the way under!"
+  },
+  {
+   "beat": "silence",
+   "say": "I came up shaking. The whole square cheered."
+  },
+  {
+   "beat": "twist",
+   "say": "Then the mayor read the next name."
+  },
+  {
+   "beat": "line",
+   "who": "Mayor",
+   "say": "Bo! Signed up by your grandma."
+  },
+  {
+   "beat": "twist",
+   "say": "Grandma Pearl winked at me."
+  },
+  {
+   "beat": "twist",
+   "say": "Bo got in up to his ankles. And screamed."
+  },
+  {
+   "beat": "twist",
+   "say": "So now we call him Toast."
+  }
+ ]
+}
