@@ -294,3 +294,10 @@ Channel: 39 subscribers; analytics still through Dec 28. #057 thank-you notes on
 - Used today: story #066, a cousin signs the hero up for the New Year's Day polar plunge (dare/grind shape set in a town-square ice tub, Grandma signed the cousin up too twist). Not a midnight story and not Christmas.
 - Next: after Jan 2 drop New Year themes; back-to-school Monday (Jan 4-5) premises, first big snow day, leftover-candy/regifting stories.
 Sources: vancouver.ca/news-calendar/polar-bear-swim-2027.aspx, nationaldaycalendar.com/celebrations/polar-bear-plunge-day-january-1, timeanddate.com/holidays/fun/polar-bear-plunge-day, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands
+
+## 2027-01-01 (daily Shorts run, ~7:00 AM ET)
+Channel: 40 subscribers; analytics through Dec 29 (90-day 44,302 views / 19,335 engaged). Dec 29 = 1,020 views.
+- Searches (viral TikTok trends this week Jan 2027, viral satisfying physics sims 2027, national days Jan 1-3 2027): trend roundups are still "January 2026"/year-in-review pages. Virlo's faceless-format tracker (updated Dec 23 2026) marks bouncing-ball physics sims as "Rising" and quotes the hook "Every bounce, its path becomes a wall." (~957K views); hydraulic-press sims (@nexusboxlab) also strong. Jan 1 = New Year's Day / resolutions.
+- Used today: "every bounce, its path turns to glass" (a new mechanic for the channel, combined with a 3-window guess) and a New Year's resolution sloth comedy (third try + deadline).
+- Next: drop New Year themes after Jan 2; back-to-school Monday (Jan 4-5) and first snow-day premises; hydraulic-press style sim still untried; a "path becomes a wall" Level 2 only if #067 holds.
+Sources: virlo.ai/agents/faceless-viral-formats-s4rsf4, fluxnote.io/guides/viral-physics-youtube-shorts-ideas-2026, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands, nationaldaycalendar.com/january/days?week=1&year=2027
