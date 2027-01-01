@@ -1,0 +1,64 @@
+{
+ "title": "My Neighbor Stole My Snow Day Spoon",
+ "shape": "grind",
+ "rule": "School starts Monday, and my neighbor Vance just stole my snow-day spoon.",
+ "town_does": "tv",
+ "hero": { "name": "Remy", "gender": "boy", "thing": "dancing", "nickname": "Snow Boy" },
+ "cast": [
+  { "name": "Vance", "role": "neighbor" },
+  { "name": "Mom", "role": "mom" }
+ ],
+ "event": "Monday morning",
+ "habit": "ice cubes down the toilet",
+ "callback": "ice cubes",
+ "pieces": [
+  { "name": "spoon", "use": "prop", "size": 1.0, "parts": [
+   { "id": "h", "shape": "box", "size": [0.12, 0.8, 0.06], "color": "#d9dee6", "at": [0, 0.4, 0] },
+   { "shape": "egg", "size": [0.34, 0.42, 0.12], "color": "#eef2f8", "at": [0, 0.55, 0], "parent": "h", "motion": "glow" },
+   { "shape": "ball", "size": [0.1, 0.1, 0.1], "color": "#7fc8ff", "at": [0, -0.3, 0.05], "parent": "h" }
+  ]},
+  { "name": "bucket", "use": "prop", "size": 1.1, "parts": [
+   { "id": "b", "shape": "cylinder", "size": [0.9, 0.8, 0.9], "color": "#2f7de1", "at": [0, 0.4, 0] },
+   { "shape": "ring", "size": [0.95, 0.08, 0.95], "color": "#1c5bb0", "at": [0, 0.4, 0], "parent": "b" },
+   { "shape": "box", "size": [0.26, 0.26, 0.26], "color": "#dff4ff", "at": [-0.18, 0.48, 0.1], "turn": [10, 25, 0], "parent": "b" },
+   { "shape": "box", "size": [0.26, 0.26, 0.26], "color": "#c9ecff", "at": [0.16, 0.5, -0.08], "turn": [0, 40, 15], "parent": "b" },
+   { "shape": "box", "size": [0.26, 0.26, 0.26], "color": "#eaf8ff", "at": [0.05, 0.62, 0.15], "turn": [20, 10, 30], "parent": "b", "motion": "glow" },
+   { "shape": "box", "size": [0.26, 0.26, 0.26], "color": "#d4f0ff", "at": [-0.1, 0.58, -0.18], "turn": [5, 60, 0], "parent": "b" }
+  ]},
+  { "name": "blower", "use": "prop", "size": 1.4, "parts": [
+   { "id": "m", "shape": "box", "size": [0.6, 0.55, 0.9], "color": "#f08a24", "at": [0, 0.5, 0] },
+   { "shape": "box", "size": [0.5, 0.15, 0.15], "color": "#2b2b2b", "at": [0, 0.38, 0], "parent": "m" },
+   { "shape": "cylinder", "size": [0.22, 1.4, 0.22], "color": "#3a3a3a", "at": [0, 0.0, 0.9], "turn": [70, 0, 0], "parent": "m" },
+   { "shape": "cylinder", "size": [0.3, 0.2, 0.3], "color": "#f08a24", "at": [0, -0.25, 1.55], "turn": [70, 0, 0], "parent": "m", "motion": "pulse" }
+  ]},
+  { "name": "volcano", "use": "big", "size": 3.2, "parts": [
+   { "id": "t", "shape": "box", "size": [3.0, 0.3, 2.4], "color": "#4caf50", "at": [0, 0.15, 0] },
+   { "id": "c", "shape": "cone", "size": [2.2, 2.2, 2.2], "color": "#8b5a2b", "at": [0, 1.25, 0], "parent": "t" },
+   { "shape": "cone", "size": [0.9, 0.5, 0.9], "color": "#e53935", "at": [0, 0.85, 0], "parent": "c", "motion": "glow" },
+   { "shape": "ball", "size": [0.35, 0.35, 0.35], "color": "#ff7043", "at": [0, 1.15, 0], "parent": "c", "motion": "bob" },
+   { "shape": "box", "size": [0.25, 0.9, 0.2], "color": "#e53935", "at": [0.35, 0.1, 0.55], "turn": [0, 0, -20], "parent": "c" },
+   { "shape": "box", "size": [0.9, 0.5, 0.05], "color": "#fff6d8", "at": [0, 0.1, 1.22], "parent": "t" }
+  ]}
+ ],
+ "lines": [
+  { "beat": "hook", "say": "School starts Monday, and my neighbor Vance just stole my snow-day spoon." },
+  { "beat": "line", "who": "Vance", "say": "No snow day, Remy. My volcano is ready." },
+  { "beat": "rule", "say": "He built that volcano for the science fair. All of winter break." },
+  { "beat": "plant", "say": "Fine. I had backup." },
+  { "beat": "alone", "say": "Pajamas on inside out. Both socks on one foot." },
+  { "beat": "laugh", "say": "Vance waved from his window. Already dressed for school." },
+  { "beat": "habit", "say": "So I dumped a whole bucket of ice cubes down the toilet. Forty cubes!" },
+  { "beat": "crisis", "say": "Vance aimed his dad's leaf blower at the clouds." },
+  { "beat": "montage", "say": "I danced the snow dance in the driveway. For one hour." },
+  { "beat": "nickname", "who": "Vance", "say": "Go home, Snow Boy. It's not working." },
+  { "beat": "crisis", "say": "Midnight. The sky was perfectly clear." },
+  { "beat": "event", "say": "Six in the morning, I ran to the window." },
+  { "beat": "crisis", "say": "Nothing. Dry street. Vance was cheering on his porch." },
+  { "beat": "alone", "say": "I put on my backpack. I lost." },
+  { "beat": "turn", "say": "Then Mom's phone buzzed." },
+  { "beat": "line", "who": "Mom", "say": "School's closed. The pipes froze!" },
+  { "beat": "twist", "say": "Frozen pipes. Forty ice cubes. You're welcome, everybody." },
+  { "beat": "line", "who": "Vance", "say": "That's not how pipes work!" },
+  { "beat": "twist", "say": "Tonight, I'm flushing a whole snowman." }
+ ]
+}

@@ -20,3 +20,4 @@ date ET | title | file link | Instagram media id
 2026-12-29 | My Brother Read My New Year's Resolution Out Loud… Big Mistake 🏀 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-29/story-resolution-jar.mp4 | 18109479557370957
 2026-12-30 | My Brother Snitched About My Winter Homework… It Backfired 📚 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-30/story-winter-packet.mp4 | 17988400727908101
 2026-12-31 | My Cousin Signed Me Up for the Polar Plunge… Grandma Had Other Plans 🧊 | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2026-12/2026-12-31/story-polar-plunge.mp4 | 18140901598661117
+2027-01-01 | My Neighbor Stole My Snow Day Spoon… So I Did THIS ❄️ | https://raw.githubusercontent.com/kunwarhundal/point-shorts/videos-2027-01/2027-01-01/story-snow-day-spoon.mp4 | 17888040603536240

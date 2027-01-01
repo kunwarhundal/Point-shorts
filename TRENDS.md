@@ -301,3 +301,10 @@ Channel: 40 subscribers; analytics through Dec 29 (90-day 44,302 views / 19,335 
 - Used today: "every bounce, its path turns to glass" (a new mechanic for the channel, combined with a 3-window guess) and a New Year's resolution sloth comedy (third try + deadline).
 - Next: drop New Year themes after Jan 2; back-to-school Monday (Jan 4-5) and first snow-day premises; hydraulic-press style sim still untried; a "path becomes a wall" Level 2 only if #067 holds.
 Sources: virlo.ai/agents/faceless-viral-formats-s4rsf4, fluxnote.io/guides/viral-physics-youtube-shorts-ideas-2026, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands, nationaldaycalendar.com/january/days?week=1&year=2027
+
+## 2027-01-01 (story task, ~1:30 PM ET)
+Channel: 40 subscribers; analytics still through Dec 29.
+- Searches (viral TikTok trend January 2027, kids back to school after winter break / snow day, national days Jan 2-3 2027): trend pages are still 2026 roundups; back-to-school and snow-day coverage is from last January (NYC/DMV reopenings, EdWeek on snow days vs remote learning). Nothing new and specific this week.
+- Used today: story #069, snow-day superstitions (spoon under the pillow, pajamas inside out, ice cubes down the toilet) on the last weekend of winter break, vs a neighbor who wants school open for his science fair. Not Christmas/NYE.
+- Next: back-to-school Monday (Jan 4) stories, first real snow day, new-year gym/resolution fails; vary the antagonist (not always a sibling) and drop the grandparent-saying beat for a while.
+Sources: abc7ny.com/post/winter-storm-nyc-public-schools-reopen-tuesday-mayor-zohran-mamdani-says-every-street-was-plowed/18483345/, edweek.org/leadership/how-remote-learning-has-changed-the-traditional-snow-day/2026/01, kapwing.com/resources/january-2026-tiktok-trends-for-creators-brands, nationaldaycalendar.com/january/days?week=1&year=2027
