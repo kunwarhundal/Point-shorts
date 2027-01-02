@@ -21,3 +21,4 @@ Targets: first milestone 500 subs + 3M Shorts views (90 days); full YPP 1,000 su
 | 2026-12-30 | 38 | 41,980 (18,384 engaged; data through Dec 27) | 7.6% / 1.40% | 3.8% / 0.42% | Dec 27 = 653 views. 2 Shorts today (#061 2026 vs 2027 battle 12 PM, #062 Read the Eyes #3 owl 8 PM); 62 Shorts total |
 | 2026-12-31 | 39 | 43,282 (19,006 engaged; data through Dec 28) | 7.8% / 1.44% | 3.9% / 0.43% | Dec 28 = 1,302 views. 2 Shorts today (#064 marble cut race 12 PM, #065 firework shapes 8 PM); 65 Shorts total |
 | 2027-01-01 | 40 | 44,302 (19,335 engaged; data through Dec 29) | 8.0% / 1.48% | 4.0% / 0.44% | Dec 29 = 1,020 views. 2 Shorts today (#067 path turns to glass 12 PM, #068 sloth bus 8 PM); 68 Shorts total |
+| 2027-01-02 | 40 | 46,266 (20,369 engaged; data through Dec 30) | 8.0% / 1.54% | 4.0% / 0.46% | Dec 30 = 1,964 views. 2 Shorts today (#070 hourglass race 12 PM, #071 beaver carve 8 PM); 71 Shorts total |
